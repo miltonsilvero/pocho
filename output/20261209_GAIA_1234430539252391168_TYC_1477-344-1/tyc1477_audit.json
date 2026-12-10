@@ -1,0 +1,87 @@
+{
+  "object_name": "TYC 1477-344-1",
+  "tic_id": "3993922",
+  "ra_deg": 219.12307,
+  "dec_deg": 15.95801,
+  "radius_arcsec": 15.0,
+  "verdict": "CLEAN_CANDIDATE",
+  "discard_reasons": [],
+  "simbad": {
+    "server_used": "simbad.harvard.edu (TAP)",
+    "by_coords": [
+      {
+        "oid": 2271375,
+        "main_id": "TYC 1477-344-1",
+        "otype": "*",
+        "ra": 219.12317765243998,
+        "dec": 15.958186069999996,
+        "nbref": 1,
+        "rvz_radvel": 37.28,
+        "otypes": "*|NIR"
+      }
+    ],
+    "by_name": [
+      {
+        "oid": 2271375,
+        "main_id": "TYC 1477-344-1",
+        "otype": "*",
+        "ra": 219.12317765243998,
+        "dec": 15.958186069999996,
+        "nbref": 1,
+        "rvz_radvel": 37.28,
+        "otypes": "*|NIR"
+      }
+    ],
+    "bibcodes": [
+      {
+        "bibcode": "2013ATel.5287....1Z",
+        "title": "A naked-eye optical transient in Bootes .",
+        "journal": "ATel"
+      }
+    ],
+    "discard_hit": false,
+    "discard_reasons": [],
+    "error": null
+  },
+  "vizier": {
+    "server_used": "vizier.cfa.harvard.edu",
+    "catalogs": {
+      "sb9": {
+        "catalog": "B/sb9/main",
+        "matched": false,
+        "rows": [],
+        "error": null
+      },
+      "wds": {
+        "catalog": "B/wds/wds",
+        "matched": false,
+        "rows": [],
+        "error": null
+      },
+      "vsx": {
+        "catalog": "B/vsx/vsx",
+        "matched": false,
+        "rows": [],
+        "error": null
+      }
+    },
+    "discard_hit": false,
+    "discard_reasons": []
+  },
+  "exofop": {
+    "tic_id": "3993922",
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=3993922",
+    "http_status": 200,
+    "has_toi": false,
+    "has_ctoi": false,
+    "has_spectra": false,
+    "has_user_notes": false,
+    "summary": "HTTP 200 | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0",
+    "error": null,
+    "counts": {
+      "spectra": 0,
+      "notes": 0,
+      "imaging": 0
+    }
+  }
+}

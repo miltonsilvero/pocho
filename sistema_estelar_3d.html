@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stellar Lab — Simulador orbital</title>
+<style>
+:root{color-scheme:dark;--bg:#050711;--panel:#0b1020eF;--line:#29334b;--muted:#98a3bb;--cyan:#75d9ff}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:#edf1ff;font-family:Inter,system-ui,Segoe UI,sans-serif}
+canvas{display:block;width:100%;height:100%}
+.hud{position:fixed;z-index:2;pointer-events:none}.brand{top:22px;left:25px}.brand h1{margin:0;font-size:20px;letter-spacing:.1em}.brand p{margin:5px 0;color:var(--muted);font-size:11px;letter-spacing:.05em}
+.pill{top:22px;right:25px;padding:8px 12px;border:1px solid #35415d;border-radius:30px;background:#0a1020bb;color:var(--cyan);font-size:10px;letter-spacing:.1em}
+.panel{position:fixed;z-index:4;right:16px;top:76px;bottom:16px;width:280px;overflow:auto;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--panel);backdrop-filter:blur(16px);box-shadow:0 12px 50px #0008}
+.panel h2{font-size:12px;letter-spacing:.13em;color:#9fb2d5;margin:2px 0 14px}.group{padding:12px 0;border-top:1px solid #222b40}.group:first-of-type{border-top:0}
+label{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#c5cde0;margin:9px 0 6px}
+output{color:#85dfff;font-variant-numeric:tabular-nums}
+select,button{font:inherit;color:#e9efff;background:#182238;border:1px solid #35415c;border-radius:8px;padding:8px;width:100%;font-size:11px}
+input[type=range]{width:100%;accent-color:#9a8cff}
+button{cursor:pointer;margin-top:7px}button:hover{background:#263552}.btnrow{display:flex;gap:7px}.btnrow button{flex:1}
+.check{display:flex;align-items:center;gap:8px;color:#c5cde0;font-size:11px;margin:9px 0}.check input{accent-color:#9a8cff}
+.note{font-size:10px;line-height:1.5;color:#8792a9;margin-top:10px}
+.info{position:fixed;z-index:2;left:24px;bottom:22px;color:#8f9ab1;font-size:10px;pointer-events:none;text-shadow:0 1px 5px #000}
+@media(max-width:700px){.panel{top:auto;bottom:10px;left:10px;right:10px;width:auto;max-height:43vh}.brand{top:12px;left:14px}.brand h1{font-size:15px}.brand p{font-size:9px}.pill{top:13px;right:12px;font-size:8px}.info{display:none}}
+</style></head>
+<body>
+<canvas id="space"></canvas>
+<div class="hud brand"><h1>STELLAR LAB</h1><p id="subtitle">SIMULACIÓN GRAVITACIONAL · MODELO KEPLERIANO</p></div>
+<div class="hud pill" id="sceneTag">3D ORBITAL VIEW</div>
+<aside class="panel">
+  <h2>LABORATORIO ESTELAR</h2>
+  <div class="group">
+    <label for="scene">Escenario</label>
+    <select id="scene"><option value="binary">Sistema binario</option><option value="planetary">Sistema planetario</option><option value="galaxy">Galaxia espiral</option></select>
+    <div class="btnrow"><button id="pause">Pausar</button><button id="reset">Reiniciar</button></div>
+  </div>
+  <div class="group">
+    <label>Velocidad temporal <output id="speedOut">1.0×</output></label>
+    <input id="speed" type="range" min="0" max="8" step=".1" value="1">
+    <label>Inclinación de cámara <output id="tiltOut">55°</output></label>
+    <input id="tilt" type="range" min="15" max="85" step="1" value="55">
+    <label>Excentricidad orbital <output id="eccOut">0.73</output></label>
+    <input id="ecc" type="range" min="0" max=".9" step=".01" value=".73">
+    <label>Escala visual <output id="zoomOut">1.0×</output></label>
+    <input id="zoom" type="range" min=".55" max="1.7" step=".05" value="1">
+    <label class="check"><input id="showOrbits" type="checkbox" checked> Mostrar órbitas</label>
+    <label class="check"><input id="showGrid" type="checkbox" checked> Cuadrícula espacial</label>
+    <label class="check"><input id="showLabels" type="checkbox" checked> Etiquetas</label>
+  </div>
+  <div class="group">
+    <h2>AGREGAR CUERPO CELESTE</h2>
+    <label for="bodyType">Tipo de objeto</label>
+    <select id="bodyType">
+      <option value="rocky">Planeta rocoso</option><option value="gas">Gigante gaseoso</option>
+      <option value="ice">Gigante helado</option><option value="star">Estrella</option>
+      <option value="neutron">Estrella de neutrones</option><option value="blackhole">Agujero negro</option>
+      <option value="comet">Cometa</option><option value="asteroid">Asteroide</option>
+    </select>
+    <button id="addBody">+ Añadir a la escena</button>
+    <p class="note">Los objetos añadidos reciben una órbita inicial propia. Podés cambiar su tipo, período y parámetros editando el arreglo <b>CONFIG.bodies</b> dentro del archivo.</p>
+  </div>
+  <div class="group">
+    <h2>PLANTILLA / PARÁMETROS</h2>
+    <p class="note">Unidades de referencia: masas solares, UA y años. El período de los cuerpos puede calcularse con la tercera ley de Kepler. La vista es una proyección 3D estilizada; no representa una integración N-cuerpos completa.</p>
+    <button id="downloadConfig">Descargar configuración JSON</button>
+  </div>
+</aside>
+<div class="info" id="status">Baricentro común · órbitas keplerianas · vista oblicua</div>
+<script>
+/* ==========================================================
+   STELLAR LAB — PLANTILLA CONFIGURABLE
+   Editá CONFIG para crear tus propios sistemas.
+   Tipos: rocky, gas, ice, star, neutron, blackhole, comet, asteroid
+   ========================================================== */
+const CONFIG = {
+  scene: "binary",
+  primary: {name:"Aurelia", type:"star", mass:1.12, color:"#ffd36b", radius:17},
+  companion: {name:"Umbra", type:"blackhole", mass:1.40, color:"#a991ff", radius:10},
+  period:4.82, eccentricity:0.73,
+  bodies:[
+    // Ejemplo de planeta para el escenario planetario:
+    {name:"Mercurio",type:"rocky",mass:0.0000017,orbit:0.39,period:0.24,e:0.12,phase:0.4,inclination:4,color:"#b9a18d",radius:3},
+    {name:"Venus",type:"rocky",mass:0.0000024,orbit:0.72,period:0.62,e:0.01,phase:2.0,inclination:3,color:"#e5c18c",radius:4},
+    {name:"Tierra",type:"rocky",mass:0.000003,orbit:1,period:1,e:0.017,phase:3.1,inclination:0,color:"#65aaff",radius:5},
+    {name:"Marte",type:"rocky",mass:0.00000032,orbit:1.52,period:1.88,e:0.09,phase:4.5,inclination:2,color:"#e17b5c",radius:4},
+    {name:"Júpiter",type:"gas",mass:0.00095,orbit:5.2,period:11.86,e:0.049,phase:1.3,inclination:1,color:"#d8ad82",radius:10},
+    {name:"Saturno",type:"gas",mass:0.00028,orbit:9.58,period:29.4,e:0.057,phase:5.4,inclination:2,color:"#e5cf9a",radius:8,ring:true}
+  ]
+};
+const TYPES={
+ rocky:{label:"Planeta rocoso",color:"#7fa9d9",radius:5,glow:0},
+ gas:{label:"Gigante gaseoso",color:"#d6b18b",radius:9,glow:0},
+ ice:{label:"Gigante helado",color:"#8ce4e9",radius:8,glow:0},
+ star:{label:"Estrella",color:"#ffd47a",radius:14,glow:1},
+ neutron:{label:"Estrella de neutrones",color:"#b8a0ff",radius:7,glow:1},
+ blackhole:{label:"Agujero negro",color:"#b49aff",radius:10,glow:1},
+ comet:{label:"Cometa",color:"#a7e9ef",radius:3,glow:0},
+ asteroid:{label:"Asteroide",color:"#a6a9b4",radius:2,glow:0}
+};
+const canvas=document.getElementById("space"),ctx=canvas.getContext("2d");
+let W,H,DPR,stars=[],time=0,last=0,running=true,speed=1,tilt=55*Math.PI/180,zoom=1,ecc=.73;
+let bodies=JSON.parse(JSON.stringify(CONFIG.bodies)),scene=CONFIG.scene;
+function resize(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;canvas.width=W*DPR;canvas.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);stars=Array.from({length:Math.floor(W*H/4200)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.3+.15,a:.2+Math.random()*.65,p:Math.random()*6.28}));}
+addEventListener("resize",resize);resize();
+function solveKepler(M,e){let E=M;for(let i=0;i<12;i++)E-=(E-e*Math.sin(E)-M)/(1-e*Math.cos(E));return E;}
+function project(x,y,z=0){const az=-.18,ca=Math.cos(az),sa=Math.sin(az),xx=x*ca-y*sa,yy=x*sa+y*ca;return{x:W*.47+xx,y:H*.49+(yy*Math.cos(tilt)-z*Math.sin(tilt))};}
+function background(){let g=ctx.createRadialGradient(W*.46,H*.48,10,W*.46,H*.48,Math.max(W,H)*.8);g.addColorStop(0,"#11182a");g.addColorStop(.5,"#080c17");g.addColorStop(1,"#020309");ctx.fillStyle=g;ctx.fillRect(0,0,W,H);for(const s of stars){ctx.globalAlpha=s.a*(.8+.2*Math.sin(time*.5+s.p));ctx.fillStyle="#dce6ff";ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill();}ctx.globalAlpha=1;}
+function grid(scale){if(!document.getElementById("showGrid").checked)return;ctx.save();ctx.strokeStyle="rgba(105,132,184,.13)";ctx.lineWidth=1;for(let i=-7;i<=7;i++){let a=project(-scale*5,i*scale*.55),b=project(scale*5,i*scale*.55),c=project(i*scale*.55,-scale*4),d=project(i*scale*.55,scale*4);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.moveTo(c.x,c.y);ctx.lineTo(d.x,d.y);ctx.stroke();}ctx.restore();}
+function glow(x,y,r,color){const grad=ctx.createRadialGradient(x,y,0,x,y,r*4.5);grad.addColorStop(0,color);grad.addColorStop(.25,color+"55");grad.addColorStop(1,"transparent");ctx.fillStyle=grad;ctx.beginPath();ctx.arc(x,y,r*4.5,0,Math.PI*2);ctx.fill();let core=ctx.createRadialGradient(x-r*.25,y-r*.25,0,x,y,r);core.addColorStop(0,"#fff");core.addColorStop(.4,color);core.addColorStop(1,color);ctx.fillStyle=core;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();}
+function label(text,x,y,color){if(!document.getElementById("showLabels").checked)return;ctx.font="11px system-ui";ctx.fillStyle=color;ctx.fillText(text,x+12,y-12);}
+function orbitPath(a,eccen,phase,inclination,color,scale){if(!document.getElementById("showOrbits").checked)return;ctx.beginPath();for(let i=0;i<=320;i++){let E=i/320*Math.PI*2,x=a*(Math.cos(E)-eccen),y=a*Math.sqrt(1-eccen*eccen)*Math.sin(E),ang=inclination*Math.PI/180,yy=y*Math.cos(ang),z=y*Math.sin(ang),p=project(x*scale,yy*scale,z*scale);if(i===0)ctx.moveTo(p.x,p.y);else ctx.lineTo(p.x,p.y);}ctx.strokeStyle=color;ctx.globalAlpha=.78;ctx.lineWidth=1.5;ctx.stroke();ctx.globalAlpha=1;}
+function drawBinary(scale){const m1=CONFIG.primary.mass,m2=CONFIG.companion.mass,total=m1+m2,a=Math.cbrt(total*CONFIG.period*CONFIG.period),b=a*Math.sqrt(1-ecc*ecc),M=(time/CONFIG.period*Math.PI*2)%(Math.PI*2),E=solveKepler(M,ecc),rx=a*(Math.cos(E)-ecc),ry=b*Math.sin(E),x1=-rx*m2/total,y1=-ry*m2/total,x2=rx*m1/total,y2=ry*m1/total;orbitPath(a*m2/total,ecc,0,0,"#efc45d",scale);orbitPath(a*m1/total,ecc,0,0,"#a991ff",scale);const p1=project(x1*scale,y1*scale),p2=project(x2*scale,y2*scale),bar=project(0,0);ctx.strokeStyle="#d6d9ee33";ctx.setLineDash([3,7]);ctx.beginPath();ctx.moveTo(p1.x,p1.y);ctx.lineTo(p2.x,p2.y);ctx.stroke();ctx.setLineDash([]);ctx.strokeStyle="#dce3ff99";ctx.beginPath();ctx.moveTo(bar.x-6,bar.y);ctx.lineTo(bar.x+6,bar.y);ctx.moveTo(bar.x,bar.y-6);ctx.lineTo(bar.x,bar.y+6);ctx.stroke();glow(p1.x,p1.y,17,"#ffd16b");glow(p2.x,p2.y,10,"#a991ff");label(CONFIG.primary.name,p1.x,p1.y,"#ffe5a1");label(CONFIG.companion.name,p2.x,p2.y,"#c8baff");}
+function drawPlanetary(scale){const star=project(0,0);glow(star.x,star.y,18,"#ffd47a");label("Sol",star.x,star.y,"#ffe4a0");bodies.forEach((b,i)=>{let a=b.orbit,e=b.e||0,period=b.period||Math.sqrt(a*a*a),E=solveKepler((time/period*Math.PI*2+(b.phase||0))%(Math.PI*2),e),x=a*(Math.cos(E)-e),y=a*Math.sqrt(1-e*e)*Math.sin(E),ang=(b.inclination||0)*Math.PI/180,yy=y*Math.cos(ang),z=y*Math.sin(ang),p=project(x*scale,yy*scale,z*scale);orbitPath(a,e,0,b.inclination||0,b.color,scale);if(b.ring){ctx.save();ctx.translate(p.x,p.y);ctx.rotate(-.3);ctx.strokeStyle="#e6d6a999";ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(0,0,(b.radius||8)*1.9,(b.radius||8)*.65,0,0,Math.PI*2);ctx.stroke();ctx.restore();}if(b.type==="star"||b.type==="neutron"||b.type==="blackhole")glow(p.x,p.y,b.radius||8,b.color);else{ctx.fillStyle=b.color;ctx.beginPath();ctx.arc(p.x,p.y,b.radius||4,0,Math.PI*2);ctx.fill();if(b.type==="comet"){ctx.strokeStyle=b.color+"88";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-22,p.y+8);ctx.stroke();}}label(b.name,p.x,p.y,b.color);});}
+function drawGalaxy(scale){const cx=W*.46,cy=H*.49,arms=3;ctx.save();ctx.translate(cx,cy);ctx.rotate(-.35);ctx.scale(1,Math.cos(tilt));let core=ctx.createRadialGradient(0,0,0,0,0,scale*.7);core.addColorStop(0,"#fff3d0");core.addColorStop(.12,"#f6c78a");core.addColorStop(.4,"#aa82db66");core.addColorStop(1,"transparent");ctx.fillStyle=core;ctx.beginPath();ctx.arc(0,0,scale*.7,0,Math.PI*2);ctx.fill();for(let i=0;i<1800;i++){let arm=i%arms,t=(i/1800)*Math.PI*9+arm*Math.PI*2/arms+time*.07,r=(.08+((i*37)%1000)/1000)*scale*2.3,angle=t+r/scale*.55,x=Math.cos(angle)*r,y=Math.sin(angle)*r*.55;ctx.globalAlpha=.25+((i*17)%70)/100;ctx.fillStyle=i%7===0?"#a9c9ff":i%5===0?"#f8d9ad":"#e9e7ff";ctx.beginPath();ctx.arc(x,y,(i%13===0?1.7:.7),0,Math.PI*2);ctx.fill();}ctx.restore();label("Galaxia espiral",cx+scale*1.3,cy,"#d7c8ff");}
+function draw(now){requestAnimationFrame(draw);if(!last)last=now;let dt=Math.min((now-last)/1000,.05);last=now;if(running)time+=dt*speed;background();let scale=Math.min(W*.095,H*.17,100)*zoom;grid(scale);if(scene==="binary")drawBinary(scale);if(scene==="planetary")drawPlanetary(scale*.62);if(scene==="galaxy")drawGalaxy(scale*.85);document.getElementById("status").textContent=`Tiempo simulado: ${time.toFixed(1)} s · ${scene==="binary"?"baricentro común":scene==="planetary"?"tráfico planetario":"dinámica galáctica ilustrativa"}`;}
+requestAnimationFrame(draw);
+const $=id=>document.getElementById(id);
+$("scene").onchange=e=>{scene=e.target.value;time=0;$("sceneTag").textContent=scene==="binary"?"BINARY STAR SYSTEM":scene==="planetary"?"PLANETARY SYSTEM":"SPIRAL GALAXY";$("subtitle").textContent=scene==="galaxy"?"ESTRUCTURA GALÁCTICA · MODELO VISUAL":"SIMULACIÓN ESTELAR · MODELO KEPLERIANO";};
+$("pause").onclick=()=>{running=!running;$("pause").textContent=running?"Pausar":"Continuar";};
+$("reset").onclick=()=>{time=0;running=true;$("pause").textContent="Pausar";};
+$("speed").oninput=e=>{speed=+e.target.value;$("speedOut").textContent=speed.toFixed(1)+"×";};
+$("tilt").oninput=e=>{tilt=+e.target.value*Math.PI/180;$("tiltOut").textContent=e.target.value+"°";};
+$("ecc").oninput=e=>{ecc=+e.target.value;$("eccOut").textContent=ecc.toFixed(2);};
+$("zoom").oninput=e=>{zoom=+e.target.value;$("zoomOut").textContent=zoom.toFixed(1)+"×";};
+$("addBody").onclick=()=>{let type=$("bodyType").value,t=TYPES[type],i=bodies.length,a=1.9+i*.8;bodies.push({name:`${t.label} ${i+1}`,type,mass:type==="star"?0.5:0.00001,orbit:a,period:Math.sqrt(a*a*a),e:.03,phase:i*1.7,inclination:(i*7)%24,color:t.color,radius:t.radius});scene="planetary";$("scene").value="planetary";$("scene").dispatchEvent(new Event("change"));};
+$("downloadConfig").onclick=()=>{let data={...CONFIG,scene,bodies,view:{speed,tilt:tilt*180/Math.PI,eccentricity:ecc,zoom}};let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="stellar-lab-config.json";a.click();URL.revokeObjectURL(a.href);};
+</script></body></html>

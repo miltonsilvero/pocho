@@ -1,0 +1,470 @@
+{
+  "target_id": "TIC 250864248",
+  "source": "EXOPLANET",
+  "signal_type": "exoplanet_candidate",
+  "tic_id": "250864248",
+  "alias": null,
+  "ra_deg": 34.6855083222414,
+  "dec_deg": 48.3439879869879,
+  "mag": 11.54780006,
+  "verdict": "NO_PRIOR_HIT",
+  "discard_reasons": [],
+  "network_failures": [],
+  "exoplanet_vet": {
+    "period_days": 24.772007,
+    "t0_btjd": 1811.332908,
+    "duration_days": 0.16667,
+    "depth_frac": 0.005785,
+    "depth_ppm": 5784.5,
+    "n_sectors": 3,
+    "sectors": [
+      "TESS Sector 85 (SPOC)",
+      "TESS Sector 18 (TESS-SPOC)",
+      "TESS Sector 85 (TESS-SPOC)"
+    ],
+    "n_transits": 2,
+    "transit_snr": 37.17,
+    "odd_even_sigma": 1.89,
+    "secondary_snr": 0.0,
+    "u_vs_v_ratio": 0.965,
+    "shape_class": "U_SHAPE",
+    "ellipsoidal_ratio": 0.008,
+    "beb_clear": true,
+    "n_neighbors_42arcsec": 8,
+    "n_high_risk_21arcsec": 0,
+    "centroid_shift": {
+      "status": "OK",
+      "n_in": 49,
+      "n_out": 252,
+      "dc1_px": 0.00019,
+      "dc2_px": 0.00049,
+      "shift_px": 0.00053,
+      "shift_arcsec": 0.011,
+      "shift_sigma": 3.71,
+      "implied_offset_arcsec": 1.92,
+      "off_target": false
+    },
+    "r_star_rsun": 1.159,
+    "teff_k": 6112.0,
+    "rp_rstar": 0.07606,
+    "rp_rearth": 9.61,
+    "rp_rjup": 0.858,
+    "a_au": 0.1734,
+    "teq_k": 696.9,
+    "insol_earth": 55.92,
+    "in_habitable_zone": false
+  },
+  "tess_aperture_beb": {
+    "status": "OK",
+    "target_gaia_row": {
+      "source_id": "354907750557662208",
+      "ra": 34.68545960498379,
+      "dec": 48.34396027460161,
+      "gmag": 11.992907,
+      "ruwe": 0.9920359,
+      "ipd_hi": 0.0,
+      "sep_arcsec": 0.15
+    },
+    "n_neighbors_42arcsec": 8,
+    "n_can_cause_dip_42arcsec": 1,
+    "n_high_risk_21arcsec": 0,
+    "max_neighbor_flux_ratio": 0.26532,
+    "beb_clear": true,
+    "high_risk_neighbors": [],
+    "neighbors": [
+      {
+        "source_id": "354907681839035904",
+        "ra": 34.691494723555884,
+        "dec": 48.34110894208607,
+        "gmag": 19.28834,
+        "ruwe": 0.9837742,
+        "ipd_hi": 0.0,
+        "sep_arcsec": 17.68,
+        "dra_arcsec": 14.32,
+        "ddec_arcsec": -10.36,
+        "dg_mag": 7.74,
+        "flux_ratio": 0.0008,
+        "can_cause_dip": false
+      },
+      {
+        "source_id": "354907720495374720",
+        "ra": 34.67543962996722,
+        "dec": 48.34225011612739,
+        "gmag": 17.838564,
+        "ruwe": 1.0067227,
+        "ipd_hi": 5.0,
+        "sep_arcsec": 24.89,
+        "dra_arcsec": -24.09,
+        "ddec_arcsec": -6.26,
+        "dg_mag": 6.29,
+        "flux_ratio": 0.00305,
+        "can_cause_dip": false
+      },
+      {
+        "source_id": "354907686136102400",
+        "ra": 34.69777679391142,
+        "dec": 48.34503163155919,
+        "gmag": 19.540272,
+        "ruwe": 1.0021996,
+        "ipd_hi": 0.0,
+        "sep_arcsec": 29.6,
+        "dra_arcsec": 29.36,
+        "ddec_arcsec": 3.76,
+        "dg_mag": 7.99,
+        "flux_ratio": 0.00064,
+        "can_cause_dip": false
+      },
+      {
+        "source_id": "354907651775141376",
+        "ra": 34.684271683818494,
+        "dec": 48.335391394687335,
+        "gmag": 20.81691,
+        "ruwe": 1.0652113,
+        "ipd_hi": 0.0,
+        "sep_arcsec": 31.09,
+        "dra_arcsec": -2.96,
+        "ddec_arcsec": -30.95,
+        "dg_mag": 9.27,
+        "flux_ratio": 0.0002,
+        "can_cause_dip": false
+      },
+      {
+        "source_id": "354907681839033088",
+        "ra": 34.697185328695326,
+        "dec": 48.339734127722885,
+        "gmag": 21.308279,
+        "ruwe": 1.7851373,
+        "ipd_hi": 3.0,
+        "sep_arcsec": 31.86,
+        "dra_arcsec": 27.94,
+        "ddec_arcsec": -15.31,
+        "dg_mag": 9.76,
+        "flux_ratio": 0.00012,
+        "can_cause_dip": false
+      },
+      {
+        "source_id": "354913626072886912",
+        "ra": 34.68899123798376,
+        "dec": 48.35263606067253,
+        "gmag": 20.705114,
+        "ruwe": 0.98776233,
+        "ipd_hi": 0.0,
+        "sep_arcsec": 32.23,
+        "dra_arcsec": 8.33,
+        "ddec_arcsec": 31.13,
+        "dg_mag": 9.16,
+        "flux_ratio": 0.00022,
+        "can_cause_dip": false
+      },
+      {
+        "source_id": "354907754855108608",
+        "ra": 34.67748773426927,
+        "dec": 48.352887659222155,
+        "gmag": 12.988364,
+        "ruwe": 0.97140193,
+        "ipd_hi": 0.0,
+        "sep_arcsec": 37.35,
+        "dra_arcsec": -19.19,
+        "ddec_arcsec": 32.04,
+        "dg_mag": 1.44,
+        "flux_ratio": 0.26532,
+        "can_cause_dip": true
+      },
+      {
+        "source_id": "354907720494279168",
+        "ra": 34.67747311624535,
+        "dec": 48.33375593657077,
+        "gmag": 20.755548,
+        "ruwe": 0.94450116,
+        "ipd_hi": 0.0,
+        "sep_arcsec": 41.55,
+        "dra_arcsec": -19.23,
+        "ddec_arcsec": -36.84,
+        "dg_mag": 9.21,
+        "flux_ratio": 0.00021,
+        "can_cause_dip": false
+      }
+    ],
+    "raw_hash": "65df5de55ee958db930a03bbb416f7c7d9b4f6a3e765b6d198863be11a1433c7"
+  },
+  "nasa_exoplanet_archive": {
+    "status": "NO_DATA",
+    "n_hits": 0,
+    "hits": [],
+    "discard_hit": false,
+    "error": null
+  },
+  "tess_eb_prsa2022": {
+    "status": "NO_DATA",
+    "n_hits": 0,
+    "hits": [],
+    "discard_hit": false,
+    "error": null
+  },
+  "gaia_deep": {
+    "status": "OK",
+    "gaia_source_id": "354907750557662208",
+    "dr3_source_id": "354907750557662208",
+    "neighbors_10arcsec": [
+      {
+        "source_id": "354907750557662208",
+        "gmag": 11.993,
+        "sep_arcsec": 0.153
+      }
+    ],
+    "co_moving_companions": [],
+    "close_blend_detected": false,
+    "blend_reason": null,
+    "ipd_amp": 0.1624,
+    "ipd_hi": 0,
+    "dr3_to_dr4_dpm_mas_yr": 0.0612,
+    "dr3_to_dr4_dpm_sigma": 3.25,
+    "dr3_to_dr4_dpm_nominal_ratio": 3.25,
+    "dr3_to_dr4_dpm_sigma_conservative": 1.15,
+    "dr3_to_dr4_systematic_floor_mas_yr": 0.05,
+    "dr3_to_dr4_systematic_floor_rationale": "Conservative 0.05 mas/yr per-axis inter-release floor motivated by zonal reference-frame, scan-law, and magnitude-dependent proper-motion systematics (~0.02-0.05 mas/yr in Gaia DR2/EDR3/DR3; Lindegren et al. 2021 A&A 649 A2; Brandt 2021 ApJS 254 42), pending an official DR3-DR4 cross-release covariance calibration.",
+    "dr3_to_dr4_caveat": "DR3 (34m) is a temporal subset of DR4 (66m); treat dPM as secondary context, not independent epochs.",
+    "dr3_non_single_star": 0,
+    "dr3_astrophysical": {
+      "teff_gspphot": "5947.3823",
+      "logg_gspphot": "4.2976",
+      "mh_gspphot": "-0.4519",
+      "distance_gspphot": "335.4545",
+      "radius_gspphot": "1.1997"
+    },
+    "dr4_all_source_rvs": {
+      "rv_nb_stat_transits_robust": "42",
+      "rv_visibility_periods_used": "31",
+      "rv_time_duration": "1827.0505",
+      "rv_min_robust": "-28.467768",
+      "rv_max_robust": "-10.66494",
+      "rv_amplitude_robust": "17.802828",
+      "rv_mean_robust": "-17.369705",
+      "rv_median_robust": "-16.805897",
+      "rv_std_dev_robust": "3.246029",
+      "rv_mean_of_errors_robust": "2.7378902",
+      "rv_uwe_robust": "1.1369927",
+      "rv_skewness": "-0.96425587",
+      "rv_abbe_value": "0.9588656",
+      "rv_chisq_pvalue": "0.10226648",
+      "fraction_double_lined": "0.0",
+      "fraction_emission_lines": "0.0",
+      "vbroad": "12.851793",
+      "vbroad_error": "1.9884368",
+      "grvs_mag_std_dev": "0.030144287"
+    },
+    "dr4_all_source_rvs_status": "OK",
+    "dr4_ap_rvs": {
+      "teff_gspspec_calib": "6130.187",
+      "logg_gspspec_calib": "4.3260903",
+      "mh_gspspec_calib": "0.01389754",
+      "alphafe_gspspec_calib": "-0.17952627"
+    },
+    "dr4_ap_rvs_status": "OK",
+    "dr4_ap_rvs_epoch_rows": 0,
+    "dr4_ap_rvs_epoch_status": "NO_DATA",
+    "dr4_datalink_epoch_rv": {
+      "status": "QUERY_FAILED",
+      "attempts": 0,
+      "error": null
+    },
+    "nss_matches": [],
+    "nss_failed_tables": [],
+    "discard_hit": false,
+    "discard_reasons": [],
+    "adql_queries": [
+      "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmra_error, pmdec, pmdec_error, ruwe, astrometric_excess_noise, astrometric_gof_al, astrometric_n_good_obs_al, astrometric_matched_transits, astrometric_params, astrometric_sigma5d_max, ipd_gof_harmonic_amplitude, ipd_frac_high_gof, radial_velocity, radial_velocity_error, rv_renormalised_gof, rv_nb_transits, rv_assumed_sb2, rvs_spec_sig_to_noise, grvs_mag, bp_rp, DISTANCE(POINT(ra, dec), POINT(34.685508, 48.343988))*3600.0 AS sep FROM gaiadr4.gaia_source WHERE CONTAINS(POINT(ra, dec), CIRCLE(34.685508, 48.343988, 0.0028)) = 1 ORDER BY sep ASC",
+      "SELECT rv_nb_stat_transits_robust, rv_visibility_periods_used, rv_time_duration, rv_min_robust, rv_max_robust, rv_amplitude_robust, rv_mean_robust, rv_median_robust, rv_std_dev_robust, rv_mean_of_errors_robust, rv_uwe_robust, rv_skewness, rv_abbe_value, rv_chisq_pvalue, fraction_double_lined, fraction_emission_lines, vbroad, vbroad_error, grvs_mag_std_dev FROM gaiadr4.all_source_rvs WHERE source_id = 354907750557662208",
+      "SELECT teff_gspspec_calib, logg_gspspec_calib, mh_gspspec_calib, alphafe_gspspec_calib FROM gaiadr4.ap_rvs WHERE source_id = 354907750557662208",
+      "SELECT COUNT(*) AS n_ep FROM gaiadr4.ap_rvs_epoch WHERE source_id = 354907750557662208"
+    ],
+    "raw_hashes": {
+      "gaiadr4_gaia_source": "6a6774809b6a8a989e002053169617cfd8d37262876692d894f0e3df99271a10",
+      "gaiadr4_all_source_rvs": "e4cccab621184e49dab1ef0b1e4951fdf4a72016e694bad10670293b26c0daf7",
+      "gaiadr4_ap_rvs": "15b8a199ed84f121d7f97df2ec7fbd4f77f8a6416d53fde0fc316041bf57a5ba",
+      "gaiadr4_ap_rvs_epoch": "5ffc6121d9507d99933810ef2dabe46d1e38489ff8e55d51c768481baf6b3f7b"
+    },
+    "dr3_summary": {
+      "source_id": "354907750557662208",
+      "ruwe": "1.2712581",
+      "rv": "-16.046562",
+      "rv_amp_robust": "11.579895"
+    },
+    "dr4_summary": {
+      "gmag": 11.9929,
+      "grvs_mag": "11.2870035",
+      "bp_rp": "0.83534336",
+      "parallax": "2.894274499875024",
+      "pmra": "-6.736062477217349",
+      "pmra_error": "0.002717248",
+      "pmdec": "-5.710994190011476",
+      "pmdec_error": "0.0027300143",
+      "ruwe": "0.9920359",
+      "astrometric_excess_noise": "0.0",
+      "astrometric_gof_al": "-0.2896829",
+      "astrometric_n_good_obs_al": "747",
+      "astrometric_matched_transits": "85",
+      "astrometric_params": "95",
+      "astrometric_sigma5d_max": "0.008192091",
+      "radial_velocity": "-17.414104",
+      "radial_velocity_error": "0.4988761",
+      "rv_renormalised_gof": "0.89493304",
+      "rv_nb_transits": "42",
+      "rv_assumed_sb2": "False",
+      "rvs_spec_sig_to_noise": "54.384857"
+    }
+  },
+  "blocking_catalogs": {
+    "object_name": "TIC 250864248",
+    "tic_id": "250864248",
+    "ra_deg": 34.6855083222414,
+    "dec_deg": 48.3439879869879,
+    "radius_arcsec": 15.0,
+    "verdict": "NO_PRIOR_HIT",
+    "discard_reasons": [],
+    "simbad": {
+      "status": "OK",
+      "server_used": "simbad.harvard.edu (TAP)",
+      "by_coords": [
+        {
+          "oid": 6845637,
+          "main_id": "TYC 3298-913-1",
+          "otype": "*",
+          "ra": 34.685509014350004,
+          "dec": 48.34398823507,
+          "nbref": 0,
+          "rvz_radvel": -15.22,
+          "otypes": "*|NIR"
+        }
+      ],
+      "by_name": [
+        {
+          "oid": 6845637,
+          "main_id": "TYC 3298-913-1",
+          "otype": "*",
+          "ra": 34.685509014350004,
+          "dec": 48.34398823507,
+          "nbref": 0,
+          "rvz_radvel": -15.22,
+          "otypes": "*|NIR"
+        }
+      ],
+      "bibcodes": [],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "error": null,
+      "raw_hash": "b80ae6b1b402e9f777797be3dee01f321ec0af38ec639a5de0ab4d0b38db7678",
+      "adql_queries": []
+    },
+    "vizier": {
+      "status": "NO_DATA",
+      "server_used": "vizier.cfa.harvard.edu",
+      "catalogs": {
+        "sb9": {
+          "catalog": "B/sb9/main",
+          "status": "NO_DATA",
+          "matched": false,
+          "rows": [],
+          "error": null,
+          "attempts": 1
+        },
+        "wds": {
+          "catalog": "B/wds/wds",
+          "status": "NO_DATA",
+          "matched": false,
+          "rows": [],
+          "error": null,
+          "attempts": 1
+        },
+        "vsx": {
+          "catalog": "B/vsx/vsx",
+          "status": "NO_DATA",
+          "matched": false,
+          "rows": [],
+          "error": null,
+          "attempts": 1
+        }
+      },
+      "failed_catalogs": [],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "raw_hash": "1df57c28b7d0bedbf8b16c5d17c7b205d719ad3b3c78a52896db4a9050923fc9"
+    },
+    "exofop": {
+      "status": "NO_DATA",
+      "tic_id": "250864248",
+      "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=250864248",
+      "http_status": 200,
+      "has_toi": false,
+      "has_ctoi": false,
+      "has_spectra": false,
+      "has_user_notes": false,
+      "summary": "HTTP 200 (NO_DATA) | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0",
+      "error": null,
+      "attempts": 1,
+      "raw_hash": "0dc7a34ca0a39baeb93a3c4664683bae4a2fc509b4dcbdf851c92cfb5007e7eb",
+      "counts": {
+        "spectra": 0,
+        "notes": 0,
+        "imaging": 0
+      }
+    }
+  },
+  "arxiv": {
+    "status": "NO_DATA",
+    "queried": [
+      "TIC 250864248"
+    ],
+    "entries": 0,
+    "error": null,
+    "attempts": 1,
+    "raw_hash": "a4d89eb725dd06c78d00fa29aa7dcbf7107e97fdc58bd9cac3e889aaffd6b797"
+  },
+  "provenance": {
+    "timestamp_utc": "2026-12-09T23:31:34+00:00",
+    "pocho_version": "2.5.0",
+    "python_version": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "random_seed": 42,
+    "package_versions": {
+      "astropy": "8.0.3",
+      "astroquery": "0.4.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "matplotlib": "3.11.2",
+      "textual": "8.2.8"
+    },
+    "adql_queries": [
+      "SELECT TOP 60 source_id, ra, dec, phot_g_mean_mag, ruwe, ipd_frac_high_gof, DISTANCE(POINT(34.685508, 48.343988), POINT(ra, dec)) * 3600.0 AS sep_arcsec FROM gaiadr4.gaia_source WHERE CONTAINS(POINT(ra, dec), CIRCLE(34.685508, 48.343988, 0.011667)) = 1 ORDER BY sep_arcsec ASC"
+    ],
+    "raw_response_hashes": {
+      "tess_aperture_42": "65df5de55ee958db930a03bbb416f7c7d9b4f6a3e765b6d198863be11a1433c7"
+    }
+  },
+  "audit_timestamp_utc": "2026-12-09T23:31:34.889578+00:00",
+  "taxonomy": {
+    "category": "EXOPLANETA_CANDIDATO",
+    "category_label": "Exoplaneta Candidato",
+    "subcategory": "Jupiter Tibio",
+    "traits": [
+      "Rp=0.86Rj",
+      "P=24.77d",
+      "Teq=697K",
+      "Forma_U",
+      "Multi-Sector(3)"
+    ],
+    "summary_line": "Exoplaneta Candidato > Jupiter Tibio | [Rp=0.86Rj] [P=24.77d] [Teq=697K] [Forma_U] [Multi-Sector(3)]"
+  },
+  "cutout": {
+    "ok": true,
+    "survey": "PanSTARRS DR1 (color)",
+    "fov_arcmin": 2.0,
+    "circle_arcsec": 8.0,
+    "errors": []
+  },
+  "exoplanet_figure_png": "<local-path>/Documents/pocho/output/20261209_TIC_250864248/exoplanet_transit_audit.png",
+  "sim3d_interactive_html": "<local-path>/Documents/pocho/output/20261209_TIC_250864248/sim3d_interactive.html"
+}

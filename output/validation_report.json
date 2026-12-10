@@ -1,0 +1,54 @@
+{
+  "mode": "offline",
+  "thresholds_used": {
+    "ruwe_min": 2.0,
+    "ruwe_max": 15.0,
+    "max_ipd_hi": 5.0,
+    "max_ipd_amp": 0.6,
+    "min_gof_al": 25.0,
+    "min_rv_gof": 8.0,
+    "min_rv_err": 1.5,
+    "min_rv_transits": 8.0
+  },
+  "n_known_binaries": 10,
+  "n_single_stars": 10,
+  "confusion_matrix": {
+    "tp": 8,
+    "fn": 2,
+    "fp": 0,
+    "tn": 10
+  },
+  "metrics": {
+    "recovery_rate_recall": 0.8,
+    "false_positive_rate": 0.0,
+    "precision": 1.0,
+    "f1_score": 0.8889
+  },
+  "missed_binaries": [
+    "SB9_SHORT_09",
+    "NSS_WIDE_10"
+  ],
+  "false_positives": [],
+  "provenance": {
+    "timestamp_utc": "2026-12-09T18:07:25+00:00",
+    "pocho_version": "2.4.0",
+    "python_version": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "random_seed": 42,
+    "package_versions": {
+      "astropy": "8.0.3",
+      "astroquery": "0.4.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "matplotlib": "3.11.2",
+      "textual": "8.2.8"
+    },
+    "adql_queries": [],
+    "raw_response_hashes": {
+      "offline_fixtures": "de73edc324e186ef21857d54b1adadf7946f2b7825caf0d4cd9f9125c0fe0e1a"
+    }
+  }
+}

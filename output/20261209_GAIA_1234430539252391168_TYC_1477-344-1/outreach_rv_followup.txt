@@ -1,0 +1,61 @@
+================================================================================
+VERSION EN ESPANOL -- CONTACTO PARA SEGUIMIENTO ESPECTROSCOPICO (RV)
+Destinatarios sugeridos: OAC / IATE (Cordoba), CASLEO (San Juan), FCAGLP (La Plata), IAFE (Buenos Aires)
+================================================================================
+
+Asunto: Blanco brillante (V = 10.70) candidato a sistema binario/triple no catalogado en Gaia DR4 para seguimiento RV -- TYC 1477-344-1
+
+Estimado/a [Nombre / Grupo de Espectroscopia Estelar],
+
+Les escribo para compartir un blanco brillante (V = 10.70) identificado en un analisis sistematico sobre Gaia DR4 (pipeline Pocho), que muestra fuerte evidencia interna de una companera no resuelta tanto en los indicadores astrometricos propios de Gaia DR4 (RUWE = 2.369, excess_noise = 0.273 mas, GOF = 38.6 sigma en 554 obs. AL sobre PSF puntual limpia con ipd_frac_high_gof = 0%) como en `gaiadr4.all_source_rvs` (amplitud robusta 26.51 km/s entre +12.58 y +39.09 km/s en 26 transitos a lo largo de 1,432 dias, error medio por transito 0.59 km/s, rv_uwe = 14.58, rv_renormalised_gof = 56.4 sigma, skewness = -1.94 tipica de orbita excentrica y rotacion lenta vbroad = 4.92 km/s). Aclaro desde el inicio por que requiere seguimiento terrestre: para esta fuente no-NSS `ap_rvs_epoch` tiene 0 filas en Gaia TAP y no se dispone de la serie temporal RV individual de Gaia; a la vez, una busqueda multi-survey (APOGEE DR17, GALAH DR3, RAVE DR6 y LAMOST DR7 LRS/MRS) muestra solo 2 espectros LRS utilizables (+38.22 +/- 4.32 y +33.30 +/- 3.50 km/s, consistentes dentro de 0.88 sigma por su error LRS) y un coadd MRS descartado por S/N ~ 2.5, por lo que no es posible ajustar el periodo orbital ni f(M) con datos de archivo.
+
+Datos principales del objeto:
+- Identificadores: TYC 1477-344-1 / Gaia DR4 1234430539252391168 / TIC 3993922
+- Coordenadas (ICRS): RA = 14h 36m 29.54s (219.12307 deg), Dec = +15d 57m 28.8s (+15.95801 deg) [Bootes, b ~ +63 deg]
+- Brillo y tipo: V = 10.70, G = 10.37, Tmag = 9.75 | Subgigante/gigante K (Teff ~ 4813 K, R ~ 3.6 R_sun, d = 310.5 +/- 2.5 pc)
+- Observabilidad desde Argentina / Hemisferio Sur: optima entre marzo y julio (altura maxima ~40-43 deg desde San Juan / Cordoba).
+
+Resumen de evidencia:
+1. Astrometria interna de Gaia DR4 (evidencia principal): RUWE = 2.369, astrometric_gof_al = 38.6 sigma en 554 observaciones AL (63 transitos) y astrometric_excess_noise = 0.273 mas (~0.085 UA) sobre una PSF puntual sin contaminacion (ipd_frac_high_gof = 0%, ipd_amp = 0.122). Como contexto secundario (teniendo en cuenta que DR3 [34m] es un subconjunto temporal de DR4 [66m] y posibles sistematicos inter-entrega), tambien se observa crecimiento de RUWE (1.744 -> 2.369) y |Delta_mu| = 0.506 mas/yr (8.3 sigma aun sumando un piso sistematico conservador de 0.05 mas/yr por eje).
+2. Espectroscopia (`gaiadr4.all_source_rvs` + auditoria multi-survey): en 26 transitos sobre 1,431.7 dias (16 periodos de visibilidad), Gaia DR4 reporta rv_min = +12.58 km/s, rv_max = +39.09 km/s, amplitud robusta = 26.51 km/s, std = 6.46 km/s frente a un error medio por transito de 0.59 km/s (rv_uwe = 14.58, rv_renormalised_gof = 56.4 sigma, p_chisq = 0.0), skewness = -1.94 y Abbe = 0.63 (firma de orbita excentrica), con fraction_double_lined = 0.0 y vbroad = 4.92 +/- 0.18 km/s (descarta gigante activa de rotacion rapida o SB2). Gaia GSP-Spec (Teff = 4845 K, log g = 3.31, [M/H] = -0.09) y 2 espectros LAMOST DR7 LRS (Teff = 4831/4797 K, log g = 3.35; RV = +38.22 +/- 4.32 y +33.30 +/- 3.50 km/s, 0.88 sigma) confirman los parametros estelares; APOGEE, GALAH y RAVE tienen 0 espectros y el unico LAMOST MRS tiene S/N ~ 2.5 (descartado).
+3. Aislamiento y fotometria: sin vecinas mas brillantes que G = 16.2 en < 8" (confirmado en recorte PanSTARRS-1) y curva TESS Sector 50 plana al 0.08% sin eclipses.
+4. Catalogos verificados en cero: SIMBAD la lista unicamente como estrella generica (`*`/`NIR`, sin ningun paper de binariedad ni orbita RV), y figura con 0 registros en todas las tablas NSS/RV/variabilidad de Gaia DR3 y DR4, SB9, WDS, VSX, ExoFOP-TESS, NASA Exoplanet Archive y NASA ADS.
+
+Dado su brillo (V = 10.70), unas pocas epocas de velocidad radial con un telescopio de 0.5-1.5 m (o REOSC/Echelle en CASLEO / Bosque Alegre) permitirian determinar el periodo orbital y la funcion de masa f(M) para distinguir entre una binaria espectroscopica intermedia, un sistema triple jerarquico o una companera compacta fria.
+
+Adjunto la figura resumen de 3 paneles (CMD Gaia DR4, aceleracion DR3->DR4 y curva TESS + recorte optico) y quedo a total disposicion si les interesa incluirlo como blanco de relleno o colaborar en una nota breve (RNAAS).
+
+Saludos cordiales,
+[Tu Nombre]
+[Tu Contacto / Email]
+
+
+================================================================================
+ENGLISH VERSION -- SPECTROSCOPIC RV FOLLOW-UP OUTREACH
+================================================================================
+
+Subject: Bright (V = 10.70) Uncatalogued Gaia DR4 Astrometric + RV Binary/Triple Candidate for RV Follow-Up -- TYC 1477-344-1
+
+Dear [Name / Spectroscopy Group],
+
+I am writing to share a bright, isolated K subgiant (V = 10.70) identified in a systematic Gaia DR4 search (Pocho pipeline) that shows strong standalone Gaia DR4 astrometric excess (`RUWE = 2.369`, `astrometric_excess_noise = 0.273 mas`, `astrometric_gof_al = 38.6 sigma` across 554 AL observations on a clean point-source PSF with `ipd_frac_high_gof = 0%`) together with `gaiadr4.all_source_rvs` large-amplitude RV variability (`rv_amplitude_robust = 26.51 km/s`, range +12.58 to +39.09 km/s over 26 transits spanning 1,432 days, mean single-transit error 0.59 km/s, `rv_uwe = 14.58`, `rv_renormalised_gof = 56.4 sigma`, `rv_skewness = -1.94`, slow rotation `vbroad = 4.92 km/s`, `fraction_double_lined = 0.0`). Because `ap_rvs_epoch` has 0 rows in Gaia DR4 TAP for this non-`nss_*` target and our multi-survey archival audit (APOGEE DR17, GALAH DR3, RAVE DR6, LAMOST DR7 LRS/MRS) returns only two usable LRS spectra (+38.22 +/- 4.32 and +33.30 +/- 3.50 km/s; consistent within 0.88 sigma) plus one low-S/N (~2.5) MRS spectrum, dedicated ground-based RV epochs are required to solve its orbital period and mass function f(M).
+
+Target Summary:
+- IDs: TYC 1477-344-1 / Gaia DR4 1234430539252391168 / TIC 3993922
+- Coordinates (ICRS): RA = 14h 36m 29.54s (219.12307 deg), Dec = +15d 57m 28.8s (+15.95801 deg) [Bootes, b ~ +63 deg]
+- Brightness & Properties: V = 10.70, G = 10.37, Tmag = 9.75 | K subgiant/giant (Teff ~ 4813 K, R ~ 3.6 R_sun, d = 310.5 +/- 2.5 pc)
+- Southern Hemisphere / Argentina visibility window: March through July.
+
+Key Observational Evidence:
+1. Standalone Gaia DR4 Astrometry (primary evidence): RUWE = 2.369, astrometric_gof_al = 38.6 sigma across 554 AL observations (63 transits), and astrometric_excess_noise = 0.273 mas (~0.085 AU) on an uncontaminated PSF (ipd_frac_high_gof = 0%, ipd_amp = 0.122). As secondary, complementary context (noting that DR3 [34m] is embedded within DR4 [66m] and potential inter-release systematics), RUWE rises from 1.744 to 2.369 alongside |Delta_mu| = 0.506 mas/yr (8.3 sigma even with a conservative 0.05 mas/yr per-axis systematic floor).
+2. Spectroscopy (`gaiadr4.all_source_rvs` + multi-survey archival audit): across 26 transits over 1,431.7 days (16 visibility periods), Gaia DR4 reports rv_min = +12.58 km/s, rv_max = +39.09 km/s, robust amplitude = 26.51 km/s, std = 6.46 km/s vs 0.59 km/s mean error (rv_uwe = 14.58, rv_renormalised_gof = 56.4 sigma, p_chisq = 0.0), skewness = -1.94 and Abbe = 0.63 (eccentric-orbit signature), fraction_double_lined = 0.0, and vbroad = 4.92 +/- 0.18 km/s (slow rotator, ruling out an active rapid rotator or SB2 blend). Gaia GSP-Spec (Teff = 4845 K, log g = 3.31, [M/H] = -0.09) and two LAMOST DR7 LRS spectra (Teff = 4831/4797 K, log g = 3.35; RV = +38.22 +/- 4.32 and +33.30 +/- 3.50 km/s, 0.88 sigma) corroborate stellar parameters; APOGEE, GALAH, and RAVE have 0 spectra and one LAMOST MRS coadd (S/N ~ 2.5) is rejected.
+3. Isolation & Photometry: No Gaia DR4 neighbors brighter than G = 16.2 within 8 arcsec (confirmed in PanSTARRS-1 cutout), flat TESS Sector 50 QLP photometry (0.08% MAD, no eclipses), no UV/IR excess.
+4. Catalog Audit: SIMBAD lists it solely as a generic star (`*`/`NIR`) with zero binarity or orbit papers; zero entries across all Gaia DR3/DR4 NSS/RV/variability tables, SB9, WDS, VSX, ExoFOP-TESS, NASA Exoplanet Archive, and NASA ADS.
+
+Because the star is bright (V = 10.70), a few spectroscopic RV epochs on a 0.5-1.5 m facility would readily constrain its orbital period and mass function f(M), distinguishing between an unresolved intermediate-period binary, a hierarchical triple, or a cool compact companion.
+
+I have attached a 3-panel summary figure (Gaia DR4 CMD, DR3-to-DR4 proper-motion acceleration, and TESS light curve + optical cutout) and would be glad to share the full data summary or collaborate on an RNAAS note if this target fits your observing queue.
+
+Best regards,
+[Your Name]
+[Your Contact / Email]

@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-09T23:37:57.142146+00:00",
+  "target_id": "GAIA 3868949769083926144",
+  "alias": "TYC 839-203-1",
+  "tic_id": "392850518",
+  "n_datasets": 15,
+  "mast_dois": [
+    "10.17909/t9qp4j",
+    "10.17909/fwdt-2x66"
+  ],
+  "ipac_dois": [
+    "10.26134/ExoFOP5"
+  ],
+  "archival_dois": [
+    "10.17876/gaia/dr.3/1",
+    "10.17876/gaia/dr.4/1"
+  ],
+  "aas_latex": {
+    "MAST": [
+      "\\dataset[10.17909/t9qp4j]{https://doi.org/10.17909/t9qp4j}",
+      "\\dataset[10.17909/fwdt-2x66]{https://doi.org/10.17909/fwdt-2x66}"
+    ],
+    "IPAC": [
+      "\\dataset[10.26134/ExoFOP5]{https://doi.org/10.26134/ExoFOP5}"
+    ],
+    "ARCHIVAL": [
+      "\\dataset[10.17876/gaia/dr.3/1]{https://doi.org/10.17876/gaia/dr.3/1}",
+      "\\dataset[10.17876/gaia/dr.4/1]{https://doi.org/10.17876/gaia/dr.4/1}"
+    ],
+    "all_lines": [
+      "\\dataset[10.17909/t9qp4j]{https://doi.org/10.17909/t9qp4j}",
+      "\\dataset[10.17909/fwdt-2x66]{https://doi.org/10.17909/fwdt-2x66}",
+      "\\dataset[10.26134/ExoFOP5]{https://doi.org/10.26134/ExoFOP5}",
+      "\\dataset[10.17876/gaia/dr.3/1]{https://doi.org/10.17876/gaia/dr.3/1}",
+      "\\dataset[10.17876/gaia/dr.4/1]{https://doi.org/10.17876/gaia/dr.4/1}"
+    ]
+  },
+  "datasets": [
+    {
+      "key": "dss2",
+      "name": "Digitized Sky Survey (DSS / DSS2 Optical Cutouts)",
+      "archive_host": "MAST",
+      "endpoint": "CDS HiPS2FITS (CDS/P/DSS2/color, CDS/P/DSS2/red) / STScI archive.stsci.edu/cgi-bin/dss_search",
+      "doi": "10.17909/t9qp4j",
+      "doi_url": "https://doi.org/10.17909/t9qp4j",
+      "aas_latex": "\\dataset[10.17909/t9qp4j]{https://doi.org/10.17909/t9qp4j}",
+      "reference": "Lasker et al. (1990, AJ, 99, 2019); McLean et al. (2000)",
+      "doi_verified": true,
+      "notes": "DataCite verified: STScI/MAST Digitized Sky Survey",
+      "usage": "DATA_USED",
+      "details": "2'x2' optical cutout (DSS2)"
+    },
+    {
+      "key": "tic_ctl",
+      "name": "TESS Input Catalog and Candidate Target List (TIC / CTL)",
+      "archive_host": "MAST",
+      "endpoint": "astroquery.mast.Catalogs.query_region(..., catalog='Tic') / FITS TICID headers",
+      "doi": "10.17909/fwdt-2x66",
+      "doi_url": "https://doi.org/10.17909/fwdt-2x66",
+      "aas_latex": "\\dataset[10.17909/fwdt-2x66]{https://doi.org/10.17909/fwdt-2x66}",
+      "reference": "Stassun et al. (2019, AJ, 158, 138)",
+      "doi_verified": true,
+      "notes": "DataCite verified: STScI/MAST TIC v8",
+      "usage": "DATA_USED",
+      "details": "TIC 392850518"
+    },
+    {
+      "key": "exofop_tess",
+      "name": "Exoplanet Follow-up Observing Program Web Service (ExoFOP-TESS)",
+      "archive_host": "IPAC",
+      "endpoint": "https://exofop.ipac.caltech.edu/tess/target.php?id=<TIC>",
+      "doi": "10.26134/ExoFOP5",
+      "doi_url": "https://doi.org/10.26134/ExoFOP5",
+      "aas_latex": "\\dataset[10.26134/ExoFOP5]{https://doi.org/10.26134/ExoFOP5}",
+      "reference": "NExScI/IPAC ExoFOP Unified Service (2022)",
+      "doi_verified": true,
+      "notes": "DataCite & IPAC verified: Unified ExoFOP (Kepler/K2/TESS)",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "HTTP 200 | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0"
+    },
+    {
+      "key": "gaia_dr3",
+      "name": "Gaia Data Release 3 (gaia_source, nss_*, vari_summary)",
+      "archive_host": "ESA/Gaia",
+      "endpoint": "astroquery.gaia.Gaia TAP (https://gea.esac.esa.int/tap-server/tap; gaiadr3.*)",
+      "doi": "10.17876/gaia/dr.3/1",
+      "doi_url": "https://doi.org/10.17876/gaia/dr.3/1",
+      "aas_latex": "\\dataset[10.17876/gaia/dr.3/1]{https://doi.org/10.17876/gaia/dr.3/1}",
+      "reference": "Gaia Collaboration et al. (2023, A&A, 674, A1)",
+      "doi_verified": true,
+      "notes": "DataCite verified table DOI for Gaia DR3 gaia_source (also CDS VizieR 10.26093/cds/vizier.1355)",
+      "usage": "DATA_USED",
+      "details": "dr3_source_id=3868949769083052544; proper motion & NSS check"
+    },
+    {
+      "key": "gaia_dr4",
+      "name": "Gaia Data Release 4 (gaia_source, all_source_rvs, ap_rvs, NSS/Variability tables)",
+      "archive_host": "ESA/Gaia",
+      "endpoint": "astroquery.gaia.Gaia TAP (https://gea.esac.esa.int/tap-server/tap; gaiadr4.*)",
+      "doi": "10.17876/gaia/dr.4/1",
+      "doi_url": "https://doi.org/10.17876/gaia/dr.4/1",
+      "aas_latex": "\\dataset[10.17876/gaia/dr.4/1]{https://doi.org/10.17876/gaia/dr.4/1}",
+      "reference": "Gaia Collaboration (2026, Gaia DR4); ESA Gaia Archive",
+      "doi_verified": true,
+      "notes": "DataCite verified table DOI for gaia_source (Gaia@AIP mirror); include standard ESA/DPAC acknowledgment",
+      "usage": "DATA_USED",
+      "details": "source_id=3868949769083926144; astrometry, RVS summary, 18 NSS/variability tables, field percentiles"
+    },
+    {
+      "key": "lamost_dr7",
+      "name": "LAMOST DR7 Low- and Medium-Resolution Spectroscopic Catalogs (LRS/MRS)",
+      "archive_host": "LAMOST",
+      "endpoint": "VizieR CfA (V/156/dr7lrs, V/156/dr7mrs, J/ApJS/258/26) / http://dr7.lamost.org/",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Luo et al. (2015, RAA, 15, 1095); LAMOST DR7 v2.0",
+      "doi_verified": false,
+      "notes": "No single minted dataset DOI; cite survey paper and dr7.lamost.org",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "LAMOST DR7 RV & SB1/SB2 audit"
+    },
+    {
+      "key": "simbad",
+      "name": "SIMBAD Astronomical Database",
+      "archive_host": "CDS/SIMBAD",
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync (astroquery.simbad / TAP)",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Wenger et al. (2000, A&AS, 143, 9)",
+      "doi_verified": false,
+      "notes": "Service without minted dataset DOI; cite Wenger et al. (2000)",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "Object type, alias & reference audit"
+    },
+    {
+      "key": "vizier_vsx",
+      "name": "AAVSO International Variable Star Index (VSX, VizieR B/vsx/vsx)",
+      "archive_host": "CDS/VizieR",
+      "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='B/vsx/vsx')",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Watson, Henden & Price (2006, SASS, 25, 47)",
+      "doi_verified": false,
+      "notes": "Dynamic catalog hosted via CDS VizieR",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "B/vsx/vsx variable star audit (0 hits)"
+    },
+    {
+      "key": "vizier_clusters",
+      "name": "Gaia DR3 Open Cluster Census (Hunt & Reffert 2023 / Cantat-Gaudin 2020)",
+      "archive_host": "CDS/VizieR",
+      "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, J/A+A/673/A114, J/A+A/640/A1)",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Hunt & Reffert (2023, A&A, 673, A114); Cantat-Gaudin et al. (2020, A&A, 640, A1)",
+      "doi_verified": false,
+      "notes": "Used for cluster membership check in DOCX catalog",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "Open cluster membership check (Hunt & Reffert 2023)"
+    },
+    {
+      "key": "vizier_hgca",
+      "name": "Hipparcos-Gaia Catalog of Accelerations (HGCA, VizieR J/ApJS/254/42)",
+      "archive_host": "CDS/VizieR",
+      "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='J/ApJS/254/42')",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Brandt (2021, ApJS, 254, 42)",
+      "doi_verified": false,
+      "notes": "Cite Brandt (2021)",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "J/ApJS/254/42 Hipparcos-Gaia acceleration audit"
+    },
+    {
+      "key": "vizier_kervella",
+      "name": "Kervella Proper-Motion Anomaly Catalog (VizieR J/A+A/657/A7)",
+      "archive_host": "CDS/VizieR",
+      "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='J/A+A/657/A7')",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Kervella, Arenou & Thevenin (2022, A&A, 657, A7)",
+      "doi_verified": false,
+      "notes": "Cite Kervella et al. (2022)",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "J/A+A/657/A7 proper-motion anomaly audit"
+    },
+    {
+      "key": "vizier_sb9",
+      "name": "SB9: 9th Catalogue of Spectroscopic Binary Orbits (VizieR B/sb9/main)",
+      "archive_host": "CDS/VizieR",
+      "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='B/sb9/main')",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Pourbaix et al. (2004, A&A, 424, 727)",
+      "doi_verified": false,
+      "notes": "Cite Pourbaix et al. (2004)",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "B/sb9/main spectroscopic binary audit (0 hits)"
+    },
+    {
+      "key": "vizier_tycho2",
+      "name": "Tycho-2 Catalogue (VizieR I/259/tyc2)",
+      "archive_host": "CDS/VizieR",
+      "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='I/259/tyc2')",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Hog et al. (2000, A&A, 355, L27)",
+      "doi_verified": false,
+      "notes": "Cite Hog et al. (2000) and CDS VizieR",
+      "usage": "DATA_USED",
+      "details": "I/259/tyc2 ~26.5 yr proper-motion baseline & TYC identifier"
+    },
+    {
+      "key": "vizier_wds",
+      "name": "Washington Double Star Catalog (WDS, VizieR B/wds/wds)",
+      "archive_host": "CDS/VizieR",
+      "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='B/wds/wds')",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "Mason et al. (2001, AJ, 122, 3466)",
+      "doi_verified": false,
+      "notes": "Cite Mason et al. (2001)",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "B/wds/wds visual double star audit (0 hits)"
+    },
+    {
+      "key": "arxiv_ads",
+      "name": "arXiv API & NASA ADS Literature Audit",
+      "archive_host": "arXiv/ADS",
+      "endpoint": "https://export.arxiv.org/api/query + https://ui.adsabs.harvard.edu/",
+      "doi": null,
+      "doi_url": null,
+      "aas_latex": null,
+      "reference": "NASA Astrophysics Data System (ADS) / Cornell arXiv",
+      "doi_verified": false,
+      "notes": "Bibliographic novelty check",
+      "usage": "ZERO_HIT_AUDIT",
+      "details": "Prior literature search (0 matching papers)"
+    }
+  ],
+  "by_archive": {
+    "MAST": [
+      {
+        "key": "dss2",
+        "name": "Digitized Sky Survey (DSS / DSS2 Optical Cutouts)",
+        "archive_host": "MAST",
+        "endpoint": "CDS HiPS2FITS (CDS/P/DSS2/color, CDS/P/DSS2/red) / STScI archive.stsci.edu/cgi-bin/dss_search",
+        "doi": "10.17909/t9qp4j",
+        "doi_url": "https://doi.org/10.17909/t9qp4j",
+        "aas_latex": "\\dataset[10.17909/t9qp4j]{https://doi.org/10.17909/t9qp4j}",
+        "reference": "Lasker et al. (1990, AJ, 99, 2019); McLean et al. (2000)",
+        "doi_verified": true,
+        "notes": "DataCite verified: STScI/MAST Digitized Sky Survey",
+        "usage": "DATA_USED",
+        "details": "2'x2' optical cutout (DSS2)"
+      },
+      {
+        "key": "tic_ctl",
+        "name": "TESS Input Catalog and Candidate Target List (TIC / CTL)",
+        "archive_host": "MAST",
+        "endpoint": "astroquery.mast.Catalogs.query_region(..., catalog='Tic') / FITS TICID headers",
+        "doi": "10.17909/fwdt-2x66",
+        "doi_url": "https://doi.org/10.17909/fwdt-2x66",
+        "aas_latex": "\\dataset[10.17909/fwdt-2x66]{https://doi.org/10.17909/fwdt-2x66}",
+        "reference": "Stassun et al. (2019, AJ, 158, 138)",
+        "doi_verified": true,
+        "notes": "DataCite verified: STScI/MAST TIC v8",
+        "usage": "DATA_USED",
+        "details": "TIC 392850518"
+      }
+    ],
+    "IPAC": [
+      {
+        "key": "exofop_tess",
+        "name": "Exoplanet Follow-up Observing Program Web Service (ExoFOP-TESS)",
+        "archive_host": "IPAC",
+        "endpoint": "https://exofop.ipac.caltech.edu/tess/target.php?id=<TIC>",
+        "doi": "10.26134/ExoFOP5",
+        "doi_url": "https://doi.org/10.26134/ExoFOP5",
+        "aas_latex": "\\dataset[10.26134/ExoFOP5]{https://doi.org/10.26134/ExoFOP5}",
+        "reference": "NExScI/IPAC ExoFOP Unified Service (2022)",
+        "doi_verified": true,
+        "notes": "DataCite & IPAC verified: Unified ExoFOP (Kepler/K2/TESS)",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "HTTP 200 | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0"
+      }
+    ],
+    "ESA/Gaia": [
+      {
+        "key": "gaia_dr3",
+        "name": "Gaia Data Release 3 (gaia_source, nss_*, vari_summary)",
+        "archive_host": "ESA/Gaia",
+        "endpoint": "astroquery.gaia.Gaia TAP (https://gea.esac.esa.int/tap-server/tap; gaiadr3.*)",
+        "doi": "10.17876/gaia/dr.3/1",
+        "doi_url": "https://doi.org/10.17876/gaia/dr.3/1",
+        "aas_latex": "\\dataset[10.17876/gaia/dr.3/1]{https://doi.org/10.17876/gaia/dr.3/1}",
+        "reference": "Gaia Collaboration et al. (2023, A&A, 674, A1)",
+        "doi_verified": true,
+        "notes": "DataCite verified table DOI for Gaia DR3 gaia_source (also CDS VizieR 10.26093/cds/vizier.1355)",
+        "usage": "DATA_USED",
+        "details": "dr3_source_id=3868949769083052544; proper motion & NSS check"
+      },
+      {
+        "key": "gaia_dr4",
+        "name": "Gaia Data Release 4 (gaia_source, all_source_rvs, ap_rvs, NSS/Variability tables)",
+        "archive_host": "ESA/Gaia",
+        "endpoint": "astroquery.gaia.Gaia TAP (https://gea.esac.esa.int/tap-server/tap; gaiadr4.*)",
+        "doi": "10.17876/gaia/dr.4/1",
+        "doi_url": "https://doi.org/10.17876/gaia/dr.4/1",
+        "aas_latex": "\\dataset[10.17876/gaia/dr.4/1]{https://doi.org/10.17876/gaia/dr.4/1}",
+        "reference": "Gaia Collaboration (2026, Gaia DR4); ESA Gaia Archive",
+        "doi_verified": true,
+        "notes": "DataCite verified table DOI for gaia_source (Gaia@AIP mirror); include standard ESA/DPAC acknowledgment",
+        "usage": "DATA_USED",
+        "details": "source_id=3868949769083926144; astrometry, RVS summary, 18 NSS/variability tables, field percentiles"
+      }
+    ],
+    "LAMOST": [
+      {
+        "key": "lamost_dr7",
+        "name": "LAMOST DR7 Low- and Medium-Resolution Spectroscopic Catalogs (LRS/MRS)",
+        "archive_host": "LAMOST",
+        "endpoint": "VizieR CfA (V/156/dr7lrs, V/156/dr7mrs, J/ApJS/258/26) / http://dr7.lamost.org/",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Luo et al. (2015, RAA, 15, 1095); LAMOST DR7 v2.0",
+        "doi_verified": false,
+        "notes": "No single minted dataset DOI; cite survey paper and dr7.lamost.org",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "LAMOST DR7 RV & SB1/SB2 audit"
+      }
+    ],
+    "CDS/SIMBAD": [
+      {
+        "key": "simbad",
+        "name": "SIMBAD Astronomical Database",
+        "archive_host": "CDS/SIMBAD",
+        "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync (astroquery.simbad / TAP)",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Wenger et al. (2000, A&AS, 143, 9)",
+        "doi_verified": false,
+        "notes": "Service without minted dataset DOI; cite Wenger et al. (2000)",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "Object type, alias & reference audit"
+      }
+    ],
+    "CDS/VizieR": [
+      {
+        "key": "vizier_vsx",
+        "name": "AAVSO International Variable Star Index (VSX, VizieR B/vsx/vsx)",
+        "archive_host": "CDS/VizieR",
+        "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='B/vsx/vsx')",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Watson, Henden & Price (2006, SASS, 25, 47)",
+        "doi_verified": false,
+        "notes": "Dynamic catalog hosted via CDS VizieR",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "B/vsx/vsx variable star audit (0 hits)"
+      },
+      {
+        "key": "vizier_clusters",
+        "name": "Gaia DR3 Open Cluster Census (Hunt & Reffert 2023 / Cantat-Gaudin 2020)",
+        "archive_host": "CDS/VizieR",
+        "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, J/A+A/673/A114, J/A+A/640/A1)",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Hunt & Reffert (2023, A&A, 673, A114); Cantat-Gaudin et al. (2020, A&A, 640, A1)",
+        "doi_verified": false,
+        "notes": "Used for cluster membership check in DOCX catalog",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "Open cluster membership check (Hunt & Reffert 2023)"
+      },
+      {
+        "key": "vizier_hgca",
+        "name": "Hipparcos-Gaia Catalog of Accelerations (HGCA, VizieR J/ApJS/254/42)",
+        "archive_host": "CDS/VizieR",
+        "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='J/ApJS/254/42')",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Brandt (2021, ApJS, 254, 42)",
+        "doi_verified": false,
+        "notes": "Cite Brandt (2021)",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "J/ApJS/254/42 Hipparcos-Gaia acceleration audit"
+      },
+      {
+        "key": "vizier_kervella",
+        "name": "Kervella Proper-Motion Anomaly Catalog (VizieR J/A+A/657/A7)",
+        "archive_host": "CDS/VizieR",
+        "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='J/A+A/657/A7')",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Kervella, Arenou & Thevenin (2022, A&A, 657, A7)",
+        "doi_verified": false,
+        "notes": "Cite Kervella et al. (2022)",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "J/A+A/657/A7 proper-motion anomaly audit"
+      },
+      {
+        "key": "vizier_sb9",
+        "name": "SB9: 9th Catalogue of Spectroscopic Binary Orbits (VizieR B/sb9/main)",
+        "archive_host": "CDS/VizieR",
+        "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='B/sb9/main')",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Pourbaix et al. (2004, A&A, 424, 727)",
+        "doi_verified": false,
+        "notes": "Cite Pourbaix et al. (2004)",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "B/sb9/main spectroscopic binary audit (0 hits)"
+      },
+      {
+        "key": "vizier_tycho2",
+        "name": "Tycho-2 Catalogue (VizieR I/259/tyc2)",
+        "archive_host": "CDS/VizieR",
+        "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='I/259/tyc2')",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Hog et al. (2000, A&A, 355, L27)",
+        "doi_verified": false,
+        "notes": "Cite Hog et al. (2000) and CDS VizieR",
+        "usage": "DATA_USED",
+        "details": "I/259/tyc2 ~26.5 yr proper-motion baseline & TYC identifier"
+      },
+      {
+        "key": "vizier_wds",
+        "name": "Washington Double Star Catalog (WDS, VizieR B/wds/wds)",
+        "archive_host": "CDS/VizieR",
+        "endpoint": "astroquery.vizier (vizier.cfa.harvard.edu, catalog='B/wds/wds')",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "Mason et al. (2001, AJ, 122, 3466)",
+        "doi_verified": false,
+        "notes": "Cite Mason et al. (2001)",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "B/wds/wds visual double star audit (0 hits)"
+      }
+    ],
+    "arXiv/ADS": [
+      {
+        "key": "arxiv_ads",
+        "name": "arXiv API & NASA ADS Literature Audit",
+        "archive_host": "arXiv/ADS",
+        "endpoint": "https://export.arxiv.org/api/query + https://ui.adsabs.harvard.edu/",
+        "doi": null,
+        "doi_url": null,
+        "aas_latex": null,
+        "reference": "NASA Astrophysics Data System (ADS) / Cornell arXiv",
+        "doi_verified": false,
+        "notes": "Bibliographic novelty check",
+        "usage": "ZERO_HIT_AUDIT",
+        "details": "Prior literature search (0 matching papers)"
+      }
+    ]
+  }
+}

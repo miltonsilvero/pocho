@@ -1,0 +1,271 @@
+{
+  "target_id": "GAIA 1378490579948989824",
+  "alias": "TYC 2579-185-1",
+  "tic_id": "24090246",
+  "source": "GAIA",
+  "signal_type": "astrometric_anomaly",
+  "ra_deg": 241.1650325175549,
+  "dec_deg": 37.32389911177746,
+  "mag": 10.4589,
+  "verdict": "CLEAN_CANDIDATE",
+  "discard_reasons": [],
+  "gaia_deep": {
+    "gaia_source_id": "1378490579948989824",
+    "dr3_source_id": "1378490579948989824",
+    "neighbors_10arcsec": [
+      {
+        "source_id": "1378490579948989824",
+        "gmag": 10.459,
+        "sep_arcsec": 0.001
+      }
+    ],
+    "co_moving_companions": [],
+    "close_blend_detected": false,
+    "blend_reason": null,
+    "ipd_amp": 0.0601,
+    "ipd_hi": 1,
+    "dr3_to_dr4_dpm_mas_yr": 0.2526,
+    "dr3_to_dr4_dpm_sigma": 7.08,
+    "dr3_non_single_star": 0,
+    "dr3_astrophysical": {
+      "teff_gspphot": "5929.146",
+      "logg_gspphot": "3.9432",
+      "mh_gspphot": "-0.2024",
+      "distance_gspphot": "346.4252",
+      "radius_gspphot": "2.2922"
+    },
+    "nss_matches": [],
+    "discard_hit": false,
+    "discard_reasons": [],
+    "dr3_summary": {
+      "source_id": "1378490579948989824",
+      "ruwe": "2.336814",
+      "rv": "--",
+      "rv_amp_robust": "--"
+    },
+    "dr4_summary": {
+      "gmag": 10.4589,
+      "bp_rp": "0.7341137",
+      "parallax": "2.6519592634654536",
+      "ruwe": "2.4965234",
+      "astrometric_excess_noise": "0.3149744",
+      "astrometric_gof_al": "53.19473",
+      "radial_velocity": "-34.46655",
+      "radial_velocity_error": "2.3772707",
+      "rv_renormalised_gof": "65.19543",
+      "rv_nb_transits": "45"
+    }
+  },
+  "lamost_and_tycho": {
+    "lamost_epochs": [
+      {
+        "ObsID": "746616074",
+        "Teff": "6046.59",
+        "logg": "4.038",
+        "RV": "-37.45"
+      }
+    ],
+    "lamost_sb_matches": 0,
+    "tycho2": {
+      "id": "TYC 2579-185-1",
+      "pmRA": "4.4",
+      "pmDE": "-13.2"
+    },
+    "classic_aliases": [],
+    "discard_hit": false,
+    "discard_reasons": []
+  },
+  "blocking_catalogs": {
+    "object_name": "TYC 2579-185-1",
+    "tic_id": "24090246",
+    "ra_deg": 241.1650325175549,
+    "dec_deg": 37.32389911177746,
+    "radius_arcsec": 15.0,
+    "verdict": "CLEAN_CANDIDATE",
+    "discard_reasons": [],
+    "simbad": {
+      "server_used": "simbad.harvard.edu (TAP)",
+      "by_coords": [
+        {
+          "oid": 2913313,
+          "main_id": "BD+37  2712",
+          "otype": "*",
+          "ra": 241.16501930001994,
+          "dec": 37.32396888806,
+          "nbref": 10,
+          "rvz_radvel": -35.02,
+          "otypes": "*|NIR"
+        }
+      ],
+      "by_name": [
+        {
+          "oid": 2913313,
+          "main_id": "BD+37  2712",
+          "otype": "*",
+          "ra": 241.16501930001994,
+          "dec": 37.32396888806,
+          "nbref": 10,
+          "rvz_radvel": -35.02,
+          "otypes": "*|NIR"
+        }
+      ],
+      "bibcodes": [
+        {
+          "bibcode": "1997A&A...323L..49P",
+          "title": "The Hipparcos Catalogue.",
+          "journal": "A&A"
+        },
+        {
+          "bibcode": "2007A&A...474..653V",
+          "title": "Validation of the new Hipparcos reduction.",
+          "journal": "A&A"
+        },
+        {
+          "bibcode": "2011MNRAS.411..435B",
+          "title": "Bayesian inference of stellar parameters and interstellar extinction  using parallaxes and multiband photometry.",
+          "journal": "MNRAS"
+        },
+        {
+          "bibcode": "2012A&A...546A..61D",
+          "title": "Radial velocities for the HIPPARCOS-Gaia Hundred-Thousand-Proper-Motion  project.",
+          "journal": "A&A"
+        },
+        {
+          "bibcode": "2012MNRAS.427..343M",
+          "title": "Fundamental parameters and infrared excesses of Hipparcos stars.",
+          "journal": "MNRAS"
+        },
+        {
+          "bibcode": "2014ASPC..485..223B",
+          "title": "The JMMC stellar diameters catalog v2 (JSDC): a new release based on SearchCal improvements",
+          "journal": "ASPC"
+        },
+        {
+          "bibcode": "2019A&A...623A..72K",
+          "title": "Stellar and substellar companions of nearby stars from Gaia DR2. Binarity from proper motion anomaly.",
+          "journal": "A&A"
+        },
+        {
+          "bibcode": "2019MNRAS.490.3158C",
+          "title": "A catalogue of stellar diameters and fluxes for mid-infrared interferometry.",
+          "journal": "MNRAS"
+        },
+        {
+          "bibcode": "2020ApJS..247...11R",
+          "title": "Radial velocity photon limits for the dwarf stars of spectral classes F-M.",
+          "journal": "ApJS"
+        },
+        {
+          "bibcode": "2021ApJS..254...42B",
+          "title": "The Hipparcos-Gaia Catalog of Accelerations: Gaia EDR3 edition.",
+          "journal": "ApJS"
+        }
+      ],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "error": null
+    },
+    "vizier": {
+      "server_used": "vizier.cfa.harvard.edu",
+      "catalogs": {
+        "sb9": {
+          "catalog": "B/sb9/main",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "wds": {
+          "catalog": "B/wds/wds",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "vsx": {
+          "catalog": "B/vsx/vsx",
+          "matched": false,
+          "rows": [],
+          "error": null
+        }
+      },
+      "discard_hit": false,
+      "discard_reasons": []
+    },
+    "exofop": {
+      "tic_id": "24090246",
+      "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=24090246",
+      "http_status": 200,
+      "has_toi": false,
+      "has_ctoi": false,
+      "has_spectra": false,
+      "has_user_notes": false,
+      "summary": "HTTP 200 | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0",
+      "error": null,
+      "counts": {
+        "spectra": 0,
+        "notes": 0,
+        "imaging": 0
+      }
+    }
+  },
+  "tess_photometry": {
+    "tic_id": "24090246",
+    "tic_meta": {},
+    "lc_products": 12,
+    "classification": "QUIET_OR_LOW_AMP",
+    "sector_used": "TESS Sector 78 (TESS-SPOC)",
+    "top5_peaks": [
+      {
+        "freq_cd": 20.95832,
+        "period_d": 0.04771,
+        "power": 0.0037,
+        "amp_ppt": 0.07,
+        "fap": 0.9999995200839549
+      },
+      {
+        "freq_cd": 13.53701,
+        "period_d": 0.07387,
+        "power": 0.0033,
+        "amp_ppt": 0.065,
+        "fap": 0.9999999999999771
+      },
+      {
+        "freq_cd": 6.68762,
+        "period_d": 0.14953,
+        "power": 0.0029,
+        "amp_ppt": 0.062,
+        "fap": 1.0
+      },
+      {
+        "freq_cd": 1.3361,
+        "period_d": 0.74844,
+        "power": 0.0028,
+        "amp_ppt": 0.06,
+        "fap": 1.0
+      },
+      {
+        "freq_cd": 4.76761,
+        "period_d": 0.20975,
+        "power": 0.0028,
+        "amp_ppt": 0.06,
+        "fap": 1.0
+      }
+    ],
+    "skewness": -0.041,
+    "odd_even_ratio": 1.308,
+    "indep_sig_freqs": 0,
+    "harmonic_sig_freqs": 0,
+    "figure_path": null,
+    "error": null
+  },
+  "arxiv": {
+    "queried": [
+      "TYC 2579-185-1",
+      "1378490579948989824",
+      "TIC 24090246"
+    ],
+    "entries": 0,
+    "error": null
+  },
+  "hallazgo_md": null,
+  "output_dir": "/home/miltix/Documents/pocho/output/20261209_GAIA_1378490579948989824_TYC_2579-185-1"
+}

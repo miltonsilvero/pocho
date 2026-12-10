@@ -1,0 +1,495 @@
+{
+  "target_id": "GAIA 1706630204532906112",
+  "alias": "TYC 4577-117-1",
+  "tic_id": "288316585",
+  "source": "GAIA",
+  "signal_type": "astrometric_anomaly",
+  "ra_deg": 263.0142652347841,
+  "dec_deg": 79.7442886366914,
+  "mag": 11.5632,
+  "verdict": "NO_PRIOR_HIT",
+  "discard_reasons": [],
+  "gaia_deep": {
+    "status": "OK",
+    "gaia_source_id": "1706630204532906112",
+    "dr3_source_id": "1706630204532906112",
+    "neighbors_10arcsec": [
+      {
+        "source_id": "1706630204532906112",
+        "gmag": 11.563,
+        "sep_arcsec": 0.001
+      }
+    ],
+    "co_moving_companions": [],
+    "close_blend_detected": false,
+    "blend_reason": null,
+    "ipd_amp": 0.0438,
+    "ipd_hi": 1,
+    "dr3_to_dr4_dpm_mas_yr": 1.7431,
+    "dr3_to_dr4_dpm_sigma": 31.78,
+    "dr3_to_dr4_dpm_nominal_ratio": 31.78,
+    "dr3_to_dr4_dpm_sigma_conservative": 23.49,
+    "dr3_to_dr4_systematic_floor_mas_yr": 0.05,
+    "dr3_to_dr4_systematic_floor_rationale": "Conservative 0.05 mas/yr per-axis inter-release floor motivated by zonal reference-frame, scan-law, and magnitude-dependent proper-motion systematics (~0.02-0.05 mas/yr in Gaia DR2/EDR3/DR3; Lindegren et al. 2021 A&A 649 A2; Brandt 2021 ApJS 254 42), pending an official DR3-DR4 cross-release covariance calibration.",
+    "dr3_to_dr4_caveat": "DR3 (34m) is a temporal subset of DR4 (66m); treat dPM as secondary context, not independent epochs.",
+    "dr3_non_single_star": 0,
+    "dr3_astrophysical": {
+      "teff_gspphot": "6218.446",
+      "logg_gspphot": "4.176",
+      "mh_gspphot": "-0.6575",
+      "distance_gspphot": "366.5946",
+      "radius_gspphot": "1.438"
+    },
+    "dr4_all_source_rvs": {
+      "rv_nb_stat_transits_robust": "36",
+      "rv_visibility_periods_used": "33",
+      "rv_time_duration": "1953.0203",
+      "rv_min_robust": "-81.31448",
+      "rv_max_robust": "-48.00856",
+      "rv_amplitude_robust": "33.305923",
+      "rv_mean_robust": "-56.63148",
+      "rv_median_robust": "-52.365616",
+      "rv_std_dev_robust": "9.850464",
+      "rv_mean_of_errors_robust": "2.2722573",
+      "rv_uwe_robust": "4.8246245",
+      "rv_skewness": "-1.495847",
+      "rv_abbe_value": "0.16016266",
+      "rv_chisq_pvalue": "0.0",
+      "fraction_double_lined": "0.0",
+      "fraction_emission_lines": "0.0",
+      "vbroad": "16.02712",
+      "vbroad_error": "2.0086212",
+      "grvs_mag_std_dev": "0.04480675"
+    },
+    "dr4_all_source_rvs_status": "OK",
+    "dr4_ap_rvs": {
+      "teff_gspspec_calib": "6363.7734",
+      "logg_gspspec_calib": "4.229579",
+      "mh_gspspec_calib": "-0.14934288",
+      "alphafe_gspspec_calib": "-0.065891355"
+    },
+    "dr4_ap_rvs_status": "OK",
+    "dr4_ap_rvs_epoch_rows": 0,
+    "dr4_ap_rvs_epoch_status": "NO_DATA",
+    "dr4_datalink_epoch_rv": {
+      "status": "QUERY_FAILED",
+      "http_status": null,
+      "n_bytes": 0,
+      "attempts": 2,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Read timed out. (read timeout=8)",
+      "raw_hash": null,
+      "note": "Network/server error on Gaia DR4 DataLink; NOT counted as negative evidence."
+    },
+    "nss_matches": [],
+    "nss_failed_tables": [],
+    "discard_hit": false,
+    "discard_reasons": [],
+    "adql_queries": [
+      "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmra_error, pmdec, pmdec_error, ruwe, astrometric_excess_noise, astrometric_gof_al, astrometric_n_good_obs_al, astrometric_matched_transits, astrometric_params, astrometric_sigma5d_max, ipd_gof_harmonic_amplitude, ipd_frac_high_gof, radial_velocity, radial_velocity_error, rv_renormalised_gof, rv_nb_transits, rv_assumed_sb2, rvs_spec_sig_to_noise, grvs_mag, bp_rp, DISTANCE(POINT(ra, dec), POINT(263.014265, 79.744289))*3600.0 AS sep FROM gaiadr4.gaia_source WHERE CONTAINS(POINT(ra, dec), CIRCLE(263.014265, 79.744289, 0.0028)) = 1 ORDER BY sep ASC",
+      "SELECT rv_nb_stat_transits_robust, rv_visibility_periods_used, rv_time_duration, rv_min_robust, rv_max_robust, rv_amplitude_robust, rv_mean_robust, rv_median_robust, rv_std_dev_robust, rv_mean_of_errors_robust, rv_uwe_robust, rv_skewness, rv_abbe_value, rv_chisq_pvalue, fraction_double_lined, fraction_emission_lines, vbroad, vbroad_error, grvs_mag_std_dev FROM gaiadr4.all_source_rvs WHERE source_id = 1706630204532906112",
+      "SELECT teff_gspspec_calib, logg_gspspec_calib, mh_gspspec_calib, alphafe_gspspec_calib FROM gaiadr4.ap_rvs WHERE source_id = 1706630204532906112",
+      "SELECT COUNT(*) AS n_ep FROM gaiadr4.ap_rvs_epoch WHERE source_id = 1706630204532906112"
+    ],
+    "raw_hashes": {
+      "gaiadr4_gaia_source": "7dec239df93e1903ce421677e952e5d6b308d4b8a9c923f9e9dd4fb0991f9e69",
+      "gaiadr4_all_source_rvs": "804cc777ba6e4fa72e7239ef973f910ac5b3a728bf93a3e7491922c383524bd2",
+      "gaiadr4_ap_rvs": "f4d86cad3a0ab78c76796d37b30133e7aefe2e627aa49b79d2d528de0abff5bd",
+      "gaiadr4_ap_rvs_epoch": "5ffc6121d9507d99933810ef2dabe46d1e38489ff8e55d51c768481baf6b3f7b"
+    },
+    "dr3_summary": {
+      "source_id": "1706630204532906112",
+      "ruwe": "1.1076734",
+      "rv": "-52.66922",
+      "rv_amp_robust": "13.451443"
+    },
+    "dr4_summary": {
+      "gmag": 11.5632,
+      "grvs_mag": "10.92011",
+      "bp_rp": "0.7340336",
+      "parallax": "2.8502854878336517",
+      "pmra": "-14.082681105832563",
+      "pmra_error": "0.05149858",
+      "pmdec": "-18.200541113233506",
+      "pmdec_error": "0.0491941",
+      "ruwe": "4.2691326",
+      "astrometric_excess_noise": "1.3722329",
+      "astrometric_gof_al": "88.80417",
+      "astrometric_n_good_obs_al": "664",
+      "astrometric_matched_transits": "75",
+      "astrometric_params": "95",
+      "astrometric_sigma5d_max": "0.13624007",
+      "radial_velocity": "-52.365616",
+      "radial_velocity_error": "2.060667",
+      "rv_renormalised_gof": "23.504065",
+      "rv_nb_transits": "36",
+      "rv_assumed_sb2": "False",
+      "rvs_spec_sig_to_noise": "64.77853"
+    },
+    "astrometric_comparison": {
+      "dr4_internal": {
+        "ruwe": 4.2691326,
+        "astrometric_excess_noise_mas": 1.3722329,
+        "astrometric_gof_al": 88.80417,
+        "astrometric_n_good_obs_al": 664.0,
+        "astrometric_matched_transits": 75.0,
+        "ipd_gof_harmonic_amplitude": 0.0438,
+        "ipd_frac_high_gof": 1
+      },
+      "dr3_to_dr4": {
+        "dpm_mas_yr": 1.7431,
+        "nominal_ratio": 31.78,
+        "conservative_sigma": 23.49,
+        "systematic_floor_mas_yr": 0.05,
+        "systematic_floor_rationale": "Conservative 0.05 mas/yr per-axis inter-release floor motivated by zonal reference-frame, scan-law, and magnitude-dependent proper-motion systematics (~0.02-0.05 mas/yr in Gaia DR2/EDR3/DR3; Lindegren et al. 2021 A&A 649 A2; Brandt 2021 ApJS 254 42), pending an official DR3-DR4 cross-release covariance calibration.",
+        "caveat": "DR3 (34m) is a temporal subset of DR4 (66m); treat dPM as secondary context, not independent epochs."
+      },
+      "tycho2_to_dr4": {
+        "available": true,
+        "tycho2_id": "TYC 4577-117-1",
+        "baseline_years_approx": 26.5,
+        "pmra_tyc2": -11.9,
+        "pmdec_tyc2": -20.5,
+        "e_pmra_tyc2": 2.1,
+        "e_pmdec_tyc2": 2.2,
+        "dpm_mas_yr": 3.17,
+        "dpm_ra_mas_yr": -2.183,
+        "dpm_dec_mas_yr": 2.299,
+        "dpm_sigma": 1.47
+      }
+    },
+    "field_control_percentiles": {
+      "status": "OK",
+      "matching_strategy": "G_RVS+/-1.0 & GSP-Spec Teff+/-400K & logg+/-0.5 (r=2.0 deg)",
+      "radius_deg": 2.0,
+      "n_control": 164,
+      "percentiles": {
+        "ruwe": {
+          "value": 4.2691,
+          "percentile": 100.0,
+          "n_control_valid": 142,
+          "n_control_ge_target": 0,
+          "control_median": 0.982,
+          "control_mad": 0.0225,
+          "control_p95": 1.3434,
+          "control_p99": 2.2313
+        },
+        "rv_renormalised_gof": {
+          "value": 23.5041,
+          "percentile": 95.73,
+          "n_control_valid": 164,
+          "n_control_ge_target": 7,
+          "control_median": 0.4845,
+          "control_mad": 0.9145,
+          "control_p95": 16.4034,
+          "control_p99": 61.6712
+        },
+        "rv_uwe": {
+          "value": 4.8246,
+          "percentile": 98.78,
+          "n_control_valid": 164,
+          "n_control_ge_target": 2,
+          "control_median": 1.0466,
+          "control_mad": 0.1202,
+          "control_p95": 1.6529,
+          "control_p99": 7.3548
+        }
+      },
+      "adql_queries": [
+        "SELECT TOP 600 g.ruwe, g.rv_renormalised_gof, r.rv_uwe_robust FROM gaiadr4.gaia_source AS g JOIN gaiadr4.all_source_rvs AS r ON g.source_id = r.source_id JOIN gaiadr4.ap_rvs AS ap ON g.source_id = ap.source_id WHERE CONTAINS(POINT(g.ra, g.dec), CIRCLE(263.01427, 79.74429, 2.00)) = 1 AND g.grvs_mag BETWEEN 9.920 AND 11.920 AND ap.teff_gspspec_calib BETWEEN 5963.8 AND 6763.8 AND ap.logg_gspspec_calib BETWEEN 3.730 AND 4.730 AND g.rv_nb_transits >= 5 AND g.source_id != 1706630204532906112"
+      ],
+      "raw_hash": "c5d14a08b2a1ab17e41a76b1ca4d8199b64f340436962a6e61a126a44415656e",
+      "error": null
+    }
+  },
+  "field_control_percentiles": {
+    "status": "OK",
+    "matching_strategy": "G_RVS+/-1.0 & GSP-Spec Teff+/-400K & logg+/-0.5 (r=2.0 deg)",
+    "radius_deg": 2.0,
+    "n_control": 164,
+    "percentiles": {
+      "ruwe": {
+        "value": 4.2691,
+        "percentile": 100.0,
+        "n_control_valid": 142,
+        "n_control_ge_target": 0,
+        "control_median": 0.982,
+        "control_mad": 0.0225,
+        "control_p95": 1.3434,
+        "control_p99": 2.2313
+      },
+      "rv_renormalised_gof": {
+        "value": 23.5041,
+        "percentile": 95.73,
+        "n_control_valid": 164,
+        "n_control_ge_target": 7,
+        "control_median": 0.4845,
+        "control_mad": 0.9145,
+        "control_p95": 16.4034,
+        "control_p99": 61.6712
+      },
+      "rv_uwe": {
+        "value": 4.8246,
+        "percentile": 98.78,
+        "n_control_valid": 164,
+        "n_control_ge_target": 2,
+        "control_median": 1.0466,
+        "control_mad": 0.1202,
+        "control_p95": 1.6529,
+        "control_p99": 7.3548
+      }
+    },
+    "adql_queries": [
+      "SELECT TOP 600 g.ruwe, g.rv_renormalised_gof, r.rv_uwe_robust FROM gaiadr4.gaia_source AS g JOIN gaiadr4.all_source_rvs AS r ON g.source_id = r.source_id JOIN gaiadr4.ap_rvs AS ap ON g.source_id = ap.source_id WHERE CONTAINS(POINT(g.ra, g.dec), CIRCLE(263.01427, 79.74429, 2.00)) = 1 AND g.grvs_mag BETWEEN 9.920 AND 11.920 AND ap.teff_gspspec_calib BETWEEN 5963.8 AND 6763.8 AND ap.logg_gspspec_calib BETWEEN 3.730 AND 4.730 AND g.rv_nb_transits >= 5 AND g.source_id != 1706630204532906112"
+    ],
+    "raw_hash": "c5d14a08b2a1ab17e41a76b1ca4d8199b64f340436962a6e61a126a44415656e",
+    "error": null
+  },
+  "lamost_and_tycho": {
+    "lamost_epochs": [],
+    "multi_survey_rv_epochs": [],
+    "rv_variability_analysis": {
+      "n_valid_epochs": 0,
+      "n_rejected_low_snr": 0,
+      "min_snr_cut": 10.0,
+      "surveys_used": [],
+      "inter_survey_floor_applied": false,
+      "inter_survey_floor_km_s": 0.0,
+      "inter_survey_floor_rationale": null,
+      "min_epochs_for_chi2": 3,
+      "valid_epochs": [],
+      "delta_rv_max_km_s": null,
+      "delta_rv_sigma": null,
+      "baseline_days": null,
+      "weighted_mean_rv": null,
+      "reduced_chi2": null,
+      "chi2_note": null,
+      "lomb_scargle_rv": null,
+      "summary": "0 valid public RV epochs (S/N >= 10)."
+    },
+    "lamost_sb_matches": 0,
+    "tycho2": {
+      "id": "TYC 4577-117-1",
+      "pmRA": "-11.9",
+      "pmDE": "-20.5",
+      "e_pmRA": "2.1",
+      "e_pmDE": "2.2"
+    },
+    "classic_aliases": [],
+    "discard_hit": false,
+    "discard_reasons": []
+  },
+  "hgca_and_kervella": {
+    "status": "NO_DATA",
+    "server_used": "vizier.cfa.harvard.edu",
+    "hip_id": null,
+    "kervella2019": null,
+    "kervella2022": null,
+    "brandt2021_hgca": null,
+    "discard_hit": false,
+    "discard_reasons": [],
+    "error": null,
+    "raw_hash": "0d4adde8809d5ddd569f3bc9e4e49641a12cb6693f246da63afa39678a4279c4"
+  },
+  "blocking_catalogs": {
+    "object_name": "TYC 4577-117-1",
+    "tic_id": "288316585",
+    "ra_deg": 263.0142652347841,
+    "dec_deg": 79.7442886366914,
+    "radius_arcsec": 15.0,
+    "verdict": "NO_PRIOR_HIT",
+    "discard_reasons": [],
+    "simbad": {
+      "status": "OK",
+      "server_used": "simbad.harvard.edu (TAP)",
+      "by_coords": [
+        {
+          "oid": 7043440,
+          "main_id": "TYC 4577-117-1",
+          "otype": "*",
+          "ra": 263.01460722499996,
+          "dec": 79.74437565357,
+          "nbref": 0,
+          "rvz_radvel": null,
+          "otypes": "*|NIR"
+        }
+      ],
+      "by_name": [
+        {
+          "oid": 7043440,
+          "main_id": "TYC 4577-117-1",
+          "otype": "*",
+          "ra": 263.01460722499996,
+          "dec": 79.74437565357,
+          "nbref": 0,
+          "rvz_radvel": null,
+          "otypes": "*|NIR"
+        }
+      ],
+      "bibcodes": [],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "error": null,
+      "raw_hash": "1165b77667a4757b2e4eba0ba1f30432385b5dd60fca984cff482ab4ef97efaf",
+      "adql_queries": []
+    },
+    "vizier": {
+      "status": "NO_DATA",
+      "server_used": "vizier.cfa.harvard.edu",
+      "catalogs": {
+        "sb9": {
+          "catalog": "B/sb9/main",
+          "status": "NO_DATA",
+          "matched": false,
+          "rows": [],
+          "error": null,
+          "attempts": 1
+        },
+        "wds": {
+          "catalog": "B/wds/wds",
+          "status": "NO_DATA",
+          "matched": false,
+          "rows": [],
+          "error": null,
+          "attempts": 1
+        },
+        "vsx": {
+          "catalog": "B/vsx/vsx",
+          "status": "NO_DATA",
+          "matched": false,
+          "rows": [],
+          "error": null,
+          "attempts": 1
+        }
+      },
+      "failed_catalogs": [],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "raw_hash": "1df57c28b7d0bedbf8b16c5d17c7b205d719ad3b3c78a52896db4a9050923fc9"
+    },
+    "exofop": {
+      "status": "NO_DATA",
+      "tic_id": "288316585",
+      "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=288316585",
+      "http_status": 200,
+      "has_toi": false,
+      "has_ctoi": false,
+      "has_spectra": false,
+      "has_user_notes": false,
+      "summary": "HTTP 200 (NO_DATA) | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0",
+      "error": null,
+      "attempts": 1,
+      "raw_hash": "39092e4f5e73451de09eb5278043a9bef6a02ee6f63fcb9ed74239892d7d2140",
+      "counts": {
+        "spectra": 0,
+        "notes": 0,
+        "imaging": 0
+      }
+    }
+  },
+  "tess_photometry": {
+    "tic_id": "288316585",
+    "tic_meta": {},
+    "lc_products": 88,
+    "classification": "PULSATING_MULTI_FREQ",
+    "sector_used": "TESS Sector 86 (TESS-SPOC)",
+    "top5_peaks": [
+      {
+        "freq_cd": 0.88144,
+        "period_d": 1.1345,
+        "power": 0.6625,
+        "amp_ppt": 3.54,
+        "fap": 0.0
+      },
+      {
+        "freq_cd": 1.76991,
+        "period_d": 0.565,
+        "power": 0.0562,
+        "amp_ppt": 0.604,
+        "fap": 6.679701789834276e-75
+      },
+      {
+        "freq_cd": 0.09839,
+        "period_d": 10.16342,
+        "power": 0.0573,
+        "amp_ppt": 0.655,
+        "fap": 1.2831718944120531e-76
+      },
+      {
+        "freq_cd": 1.00191,
+        "period_d": 0.99809,
+        "power": 0.0393,
+        "amp_ppt": 0.473,
+        "fap": 1.2874574114450928e-50
+      },
+      {
+        "freq_cd": 0.82874,
+        "period_d": 1.20665,
+        "power": 0.0163,
+        "amp_ppt": 0.301,
+        "fap": 3.19236820528845e-18
+      }
+    ],
+    "skewness": -0.191,
+    "odd_even_ratio": 0.112,
+    "indep_sig_freqs": 3,
+    "harmonic_sig_freqs": 1,
+    "error": null
+  },
+  "arxiv": {
+    "status": "NO_DATA",
+    "queried": [
+      "TYC 4577-117-1",
+      "1706630204532906112",
+      "TIC 288316585"
+    ],
+    "entries": 0,
+    "error": null,
+    "attempts": 1,
+    "raw_hash": "10419f28b2b6410a93db9b6b77b8378278edc83c2538305525c24b3e7d718049"
+  },
+  "provenance": {
+    "timestamp_utc": "2026-12-09T20:02:17+00:00",
+    "pocho_version": "2.4.0",
+    "python_version": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "random_seed": 42,
+    "package_versions": {
+      "astropy": "8.0.3",
+      "astroquery": "0.4.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "matplotlib": "3.11.2",
+      "textual": "8.2.8"
+    },
+    "adql_queries": [
+      "SELECT source_id, ra, dec, phot_g_mean_mag, parallax, pmra, pmra_error, pmdec, pmdec_error, ruwe, astrometric_excess_noise, astrometric_gof_al, astrometric_n_good_obs_al, astrometric_matched_transits, astrometric_params, astrometric_sigma5d_max, ipd_gof_harmonic_amplitude, ipd_frac_high_gof, radial_velocity, radial_velocity_error, rv_renormalised_gof, rv_nb_transits, rv_assumed_sb2, rvs_spec_sig_to_noise, grvs_mag, bp_rp, DISTANCE(POINT(ra, dec), POINT(263.014265, 79.744289))*3600.0 AS sep FROM gaiadr4.gaia_source WHERE CONTAINS(POINT(ra, dec), CIRCLE(263.014265, 79.744289, 0.0028)) = 1 ORDER BY sep ASC",
+      "SELECT rv_nb_stat_transits_robust, rv_visibility_periods_used, rv_time_duration, rv_min_robust, rv_max_robust, rv_amplitude_robust, rv_mean_robust, rv_median_robust, rv_std_dev_robust, rv_mean_of_errors_robust, rv_uwe_robust, rv_skewness, rv_abbe_value, rv_chisq_pvalue, fraction_double_lined, fraction_emission_lines, vbroad, vbroad_error, grvs_mag_std_dev FROM gaiadr4.all_source_rvs WHERE source_id = 1706630204532906112",
+      "SELECT teff_gspspec_calib, logg_gspspec_calib, mh_gspspec_calib, alphafe_gspspec_calib FROM gaiadr4.ap_rvs WHERE source_id = 1706630204532906112",
+      "SELECT COUNT(*) AS n_ep FROM gaiadr4.ap_rvs_epoch WHERE source_id = 1706630204532906112",
+      "SELECT TOP 600 g.ruwe, g.rv_renormalised_gof, r.rv_uwe_robust FROM gaiadr4.gaia_source AS g JOIN gaiadr4.all_source_rvs AS r ON g.source_id = r.source_id JOIN gaiadr4.ap_rvs AS ap ON g.source_id = ap.source_id WHERE CONTAINS(POINT(g.ra, g.dec), CIRCLE(263.01427, 79.74429, 2.00)) = 1 AND g.grvs_mag BETWEEN 9.920 AND 11.920 AND ap.teff_gspspec_calib BETWEEN 5963.8 AND 6763.8 AND ap.logg_gspspec_calib BETWEEN 3.730 AND 4.730 AND g.rv_nb_transits >= 5 AND g.source_id != 1706630204532906112"
+    ],
+    "raw_response_hashes": {
+      "gaiadr4_gaia_source": "7dec239df93e1903ce421677e952e5d6b308d4b8a9c923f9e9dd4fb0991f9e69",
+      "gaiadr4_all_source_rvs": "804cc777ba6e4fa72e7239ef973f910ac5b3a728bf93a3e7491922c383524bd2",
+      "gaiadr4_ap_rvs": "f4d86cad3a0ab78c76796d37b30133e7aefe2e627aa49b79d2d528de0abff5bd",
+      "gaiadr4_ap_rvs_epoch": "5ffc6121d9507d99933810ef2dabe46d1e38489ff8e55d51c768481baf6b3f7b",
+      "field_control_percentiles": "c5d14a08b2a1ab17e41a76b1ca4d8199b64f340436962a6e61a126a44415656e",
+      "simbad": "1165b77667a4757b2e4eba0ba1f30432385b5dd60fca984cff482ab4ef97efaf",
+      "vizier": "1df57c28b7d0bedbf8b16c5d17c7b205d719ad3b3c78a52896db4a9050923fc9",
+      "exofop": "39092e4f5e73451de09eb5278043a9bef6a02ee6f63fcb9ed74239892d7d2140",
+      "hgca_kervella": "0d4adde8809d5ddd569f3bc9e4e49641a12cb6693f246da63afa39678a4279c4",
+      "arxiv": "10419f28b2b6410a93db9b6b77b8378278edc83c2538305525c24b3e7d718049"
+    }
+  },
+  "cutout": {
+    "ok": true,
+    "survey": "PanSTARRS DR1 (color)",
+    "fov_arcmin": 2.0,
+    "circle_arcsec": 8.0,
+    "errors": []
+  },
+  "sim3d_interactive_html": "<local-path>/Documents/pocho/output/20261209_GAIA_1706630204532906112_TYC_4577-117-1/sim3d_interactive.html"
+}

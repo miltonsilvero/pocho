@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+POCHO_DIR="/home/miltix/Documents/pocho"
+cd "$POCHO_DIR"
+exec "$POCHO_DIR/.venv/bin/python" "$POCHO_DIR/tui.py" "$@"

@@ -1,0 +1,27 @@
+# Entornos virtuales y caché Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Datos locales, modelos y logs (según SPECS2.md)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/*.csv
+data/*.md
+models/*.joblib
+logs/*.log
+
+# Archivos FITS temporales (nunca deben persistirse)
+*.fits
+*.fit
+
+# Sistema operativo / IDE
+.DS_Store
+.vscode/
+.idea/

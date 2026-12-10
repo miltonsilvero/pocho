@@ -1,0 +1,151 @@
+{
+  "gaia_dr4_pair": [
+    {
+      "source_id": "2315305857256039296",
+      "ra": "5.633722500265623",
+      "dec": "-33.625119326410974",
+      "parallax": "0.8681506363910229",
+      "parallax_error": "0.031141192",
+      "pmra": "15.287921294704299",
+      "pmra_error": "0.016349757",
+      "pmdec": "-3.5289432467380353",
+      "pmdec_error": "0.0149183925",
+      "phot_g_mean_mag": "12.5878",
+      "bp_rp": "0.40916157",
+      "ruwe": "3.91795",
+      "astrometric_excess_noise": "0.3818267",
+      "astrometric_gof_al": "78.91279",
+      "ipd_gof_harmonic_amplitude": "0.40638748",
+      "ipd_frac_high_gof": "0",
+      "radial_velocity": "32.09004",
+      "radial_velocity_error": "1.7384127",
+      "rv_renormalised_gof": "31.81391",
+      "rv_nb_transits": "21"
+    },
+    {
+      "source_id": "2315305857256039168",
+      "ra": "5.633911820441724",
+      "dec": "-33.625222705354176",
+      "parallax": "-0.8688036529416876",
+      "parallax_error": "0.7509432",
+      "pmra": "15.002235597954925",
+      "pmra_error": "0.4660147",
+      "pmdec": "-4.14545901407036",
+      "pmdec_error": "0.3565681",
+      "phot_g_mean_mag": "17.154974",
+      "bp_rp": "--",
+      "ruwe": "7.812769",
+      "astrometric_excess_noise": "3.9336941",
+      "astrometric_gof_al": "65.692894",
+      "ipd_gof_harmonic_amplitude": "1.8042054",
+      "ipd_frac_high_gof": "81",
+      "radial_velocity": "--",
+      "radial_velocity_error": "--",
+      "rv_renormalised_gof": "--",
+      "rv_nb_transits": "--"
+    }
+  ],
+  "gaia_dr3_by_coord": [
+    {
+      "source_id": "2315305857254740992",
+      "ra": "5.633714908924407",
+      "dec": "-33.62511790480373",
+      "parallax": "0.9763298893352358",
+      "parallax_error": "0.021668192",
+      "pmra": "15.299892709042803",
+      "pmra_error": "0.015187095",
+      "pmdec": "-3.6338156717219454",
+      "pmdec_error": "0.021377029",
+      "phot_g_mean_mag": "12.57588",
+      "bp_rp": "0.39686584",
+      "ruwe": "1.4979054",
+      "astrometric_excess_noise": "0.15261027",
+      "astrometric_excess_noise_sig": "29.667513",
+      "radial_velocity": "--",
+      "radial_velocity_error": "--",
+      "rv_amplitude_robust": "--",
+      "non_single_star": "0",
+      "sep": "0.024572524149602818"
+    }
+  ],
+  "gaia_dr3_ap": [
+    {
+      "source_id": "2315305857254740992",
+      "teff_gspphot": "7362.8975",
+      "logg_gspphot": "4.16",
+      "mh_gspphot": "-0.3361",
+      "distance_gspphot": "969.8948",
+      "radius_gspphot": "1.6161",
+      "teff_gspspec": "--"
+    }
+  ],
+  "tic": {
+    "ID": "308208337",
+    "Tmag": "12.3772",
+    "Teff": "7341.0",
+    "logg": "4.30349",
+    "rad": "1.50886",
+    "mass": "1.67",
+    "contratio": "0.000469962455",
+    "dstArcSec": "0.2758076712654583"
+  },
+  "exofop": {
+    "tic_id": "308208337",
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=308208337",
+    "http_status": 200,
+    "has_toi": false,
+    "has_ctoi": false,
+    "has_spectra": false,
+    "has_user_notes": false,
+    "summary": "HTTP 200 | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0",
+    "error": null,
+    "counts": {
+      "spectra": 0,
+      "notes": 0,
+      "imaging": 0
+    }
+  },
+  "photometry": {
+    "2MASS": {
+      "RAJ2000": "5.633693",
+      "DEJ2000": "-33.625084",
+      "2MASS": "00223208-3337303",
+      "Jmag": "12.026",
+      "e_Jmag": "0.027",
+      "Hmag": "11.915",
+      "e_Hmag": "0.026",
+      "Kmag": "11.881",
+      "e_Kmag": "0.026",
+      "Qflg": "AAA",
+      "Rflg": "222",
+      "Bflg": "111"
+    },
+    "AllWISE": {
+      "AllWISE": "J002232.08-333730.4",
+      "RAJ2000": "5.633705",
+      "DEJ2000": "-33.6251336",
+      "Im": "Im",
+      "W1mag": "11.855",
+      "e_W1mag": "0.024",
+      "W2mag": "11.878",
+      "e_W2mag": "0.022",
+      "W3mag": "11.636",
+      "e_W3mag": "0.21",
+      "W4mag": "8.696",
+      "e_W4mag": "--"
+    }
+  },
+  "tess_lc_count": 12,
+  "tess_lc_analysis": {
+    "author": "TESS-SPOC",
+    "sector": "TESS Sector 02",
+    "n_points": 1196,
+    "baseline_d": 27.35,
+    "std_ppm": 1897.8,
+    "amp_p95_p05_pct": 0.618,
+    "ls_best_period_d": 0.52323,
+    "ls_best_power": 0.1416,
+    "ls_fap": 8.874337661889104e-36
+  },
+  "arxiv_entries": 0
+}

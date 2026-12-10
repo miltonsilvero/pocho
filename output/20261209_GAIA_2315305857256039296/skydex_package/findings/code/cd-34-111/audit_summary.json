@@ -1,0 +1,512 @@
+{
+  "target_id": "GAIA 2315305857256039296",
+  "alias": null,
+  "source": "GAIA",
+  "signal_type": "astrometric_anomaly",
+  "ra_deg": 5.633722500265623,
+  "dec_deg": -33.625119326410974,
+  "mag": 12.5878,
+  "verdict": "CLEAN_CANDIDATE",
+  "discard_reasons": [],
+  "gaia_deep": {
+    "gaia_source_id": "2315305857256039296",
+    "neighbors_10arcsec": [
+      {
+        "source_id": "2315305857256039296",
+        "gmag": 12.588,
+        "sep_arcsec": 0.002
+      },
+      {
+        "source_id": "2315305857256039168",
+        "gmag": 17.155,
+        "sep_arcsec": 0.678
+      }
+    ],
+    "close_blend_detected": false,
+    "blend_reason": null,
+    "ipd_amp": 0.4064,
+    "ipd_hi": 0,
+    "dr3_to_dr4_dpm_mas_yr": null,
+    "dr3_to_dr4_dpm_sigma": null,
+    "dr3_non_single_star": 0,
+    "nss_matches": [],
+    "discard_hit": false,
+    "discard_reasons": [],
+    "dr4_summary": {
+      "gmag": 12.5878,
+      "bp_rp": "0.40916157",
+      "parallax": "0.8681506363910229",
+      "ruwe": "3.91795",
+      "astrometric_excess_noise": "0.3818267",
+      "astrometric_gof_al": "78.91279",
+      "radial_velocity": "32.09004",
+      "radial_velocity_error": "1.7384127",
+      "rv_renormalised_gof": "31.81391",
+      "rv_nb_transits": "21"
+    },
+    "field_control_percentiles": {
+      "status": "OK",
+      "matching_strategy": "G_RVS+/-1.0 & BP-RP+/-0.20 fallback (r=2.0 deg)",
+      "radius_deg": 2.0,
+      "n_control": 18,
+      "percentiles": {
+        "ruwe": {
+          "value": 3.9179,
+          "percentile": 92.31,
+          "n_control_valid": 13,
+          "n_control_ge_target": 1,
+          "control_median": 1.0224,
+          "control_mad": 0.0254,
+          "control_p95": 3.416,
+          "control_p99": 4.8053
+        },
+        "rv_renormalised_gof": {
+          "value": 31.8139,
+          "percentile": 100.0,
+          "n_control_valid": 7,
+          "n_control_ge_target": 0,
+          "control_median": 0.0316,
+          "control_mad": 1.0904,
+          "control_p95": 13.3058,
+          "control_p99": 17.4832
+        },
+        "rv_uwe": {
+          "value": null,
+          "percentile": null,
+          "n_valid": 18
+        }
+      },
+      "adql_queries": [
+        "SELECT TOP 600 g.ruwe, g.rv_renormalised_gof, r.rv_uwe_robust FROM gaiadr4.gaia_source AS g JOIN gaiadr4.all_source_rvs AS r ON g.source_id = r.source_id WHERE CONTAINS(POINT(g.ra, g.dec), CIRCLE(5.63372, -33.62512, 2.00)) = 1 AND g.phot_g_mean_mag BETWEEN 11.588 AND 13.588 AND g.bp_rp BETWEEN 0.209 AND 0.609 AND g.rv_nb_transits >= 5 AND g.source_id != 2315305857256039296"
+      ],
+      "raw_hash": "a41c1ded4d7d359a1ee622b0758195196168b451baf6a4ea0dd968ff1e832810",
+      "error": null
+    }
+  },
+  "lamost_and_tycho": {
+    "lamost_epochs": [],
+    "lamost_sb_matches": 0,
+    "tycho2": null,
+    "classic_aliases": [],
+    "discard_hit": false,
+    "discard_reasons": []
+  },
+  "blocking_catalogs": {
+    "object_name": "GAIA 2315305857256039296",
+    "tic_id": null,
+    "ra_deg": 5.633722500265623,
+    "dec_deg": -33.625119326410974,
+    "radius_arcsec": 15.0,
+    "verdict": "CLEAN_CANDIDATE",
+    "discard_reasons": [],
+    "simbad": {
+      "server_used": "simbad.harvard.edu (TAP)",
+      "by_coords": [
+        {
+          "oid": 1209497,
+          "main_id": "CD-34   111",
+          "otype": "*",
+          "ra": 5.633625,
+          "dec": -33.62511111111112,
+          "nbref": 3,
+          "rvz_radvel": null,
+          "otypes": "*"
+        }
+      ],
+      "by_name": [],
+      "bibcodes": [
+        {
+          "bibcode": "1968BOTT....4..253P",
+          "title": "A finding list of stars of spectral type A7 and earlier in regions at high galactic latitudes. II. South Galactic Pole.",
+          "journal": "BOTT"
+        },
+        {
+          "bibcode": "1971AJ.....76..338S",
+          "title": "A finding list of early-type stars near the South Galactic Pole.",
+          "journal": "AJ"
+        },
+        {
+          "bibcode": "1988ApJS...68..463L",
+          "title": "Young, high-velocity A stars. I. Rotational velocities and a catalog of early-type stars at the South Galactic Pole.",
+          "journal": "ApJS"
+        }
+      ],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "error": null
+    },
+    "vizier": {
+      "server_used": "vizier.cfa.harvard.edu",
+      "catalogs": {
+        "sb9": {
+          "catalog": "B/sb9/main",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "wds": {
+          "catalog": "B/wds/wds",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "vsx": {
+          "catalog": "B/vsx/vsx",
+          "matched": false,
+          "rows": [],
+          "error": null
+        }
+      },
+      "discard_hit": false,
+      "discard_reasons": []
+    },
+    "exofop": {
+      "skipped": true
+    }
+  },
+  "field_control_percentiles": {
+    "status": "OK",
+    "matching_strategy": "G_RVS+/-1.0 & BP-RP+/-0.20 fallback (r=2.0 deg)",
+    "radius_deg": 2.0,
+    "n_control": 18,
+    "percentiles": {
+      "ruwe": {
+        "value": 3.9179,
+        "percentile": 92.31,
+        "n_control_valid": 13,
+        "n_control_ge_target": 1,
+        "control_median": 1.0224,
+        "control_mad": 0.0254,
+        "control_p95": 3.416,
+        "control_p99": 4.8053
+      },
+      "rv_renormalised_gof": {
+        "value": 31.8139,
+        "percentile": 100.0,
+        "n_control_valid": 7,
+        "n_control_ge_target": 0,
+        "control_median": 0.0316,
+        "control_mad": 1.0904,
+        "control_p95": 13.3058,
+        "control_p99": 17.4832
+      },
+      "rv_uwe": {
+        "value": null,
+        "percentile": null,
+        "n_valid": 18
+      }
+    },
+    "adql_queries": [
+      "SELECT TOP 600 g.ruwe, g.rv_renormalised_gof, r.rv_uwe_robust FROM gaiadr4.gaia_source AS g JOIN gaiadr4.all_source_rvs AS r ON g.source_id = r.source_id WHERE CONTAINS(POINT(g.ra, g.dec), CIRCLE(5.63372, -33.62512, 2.00)) = 1 AND g.phot_g_mean_mag BETWEEN 11.588 AND 13.588 AND g.bp_rp BETWEEN 0.209 AND 0.609 AND g.rv_nb_transits >= 5 AND g.source_id != 2315305857256039296"
+    ],
+    "raw_hash": "a41c1ded4d7d359a1ee622b0758195196168b451baf6a4ea0dd968ff1e832810",
+    "error": null
+  },
+  "tess_multisector_prewhitening": {
+    "tic_id": "308208337",
+    "tess_classification": "PULSATING_MULTI_FREQ (gDor/dSct)",
+    "sectors_analyzed": [
+      {
+        "mission": "TESS Sector 02",
+        "author": "TESS-SPOC",
+        "exptime_s": 1800.0,
+        "n_points": 1196,
+        "std_ppt": 1.898,
+        "skewness": 0.095,
+        "d_even_ppt": 1.0,
+        "d_odd_ppt": 0.854,
+        "odd_even_ratio": 0.146,
+        "indep_sig_freqs": 4,
+        "harmonic_sig_freqs": 0,
+        "top5_peaks": [
+          {
+            "freq_cd": 18.7202,
+            "period_d": 0.05342,
+            "power": 0.176,
+            "amp_ppt": 1.127,
+            "fap": 2.4299276790088297e-46
+          },
+          {
+            "freq_cd": 1.91119,
+            "period_d": 0.52323,
+            "power": 0.1722,
+            "amp_ppt": 1.015,
+            "fap": 3.934262017734218e-45
+          },
+          {
+            "freq_cd": 1.62605,
+            "period_d": 0.61499,
+            "power": 0.0785,
+            "amp_ppt": 0.621,
+            "fap": 1.4419995080365315e-17
+          },
+          {
+            "freq_cd": 13.0319,
+            "period_d": 0.07673,
+            "power": 0.0674,
+            "amp_ppt": 0.553,
+            "fap": 1.7507652399697032e-14
+          },
+          {
+            "freq_cd": 2.00624,
+            "period_d": 0.49844,
+            "power": 0.0692,
+            "amp_ppt": 0.542,
+            "fap": 5.598595181207256e-15
+          }
+        ]
+      },
+      {
+        "mission": "TESS Sector 29",
+        "author": "TESS-SPOC",
+        "exptime_s": 600.0,
+        "n_points": 2973,
+        "std_ppt": 2.58,
+        "skewness": 0.085,
+        "d_even_ppt": 0.832,
+        "d_odd_ppt": 1.248,
+        "odd_even_ratio": 0.333,
+        "indep_sig_freqs": 4,
+        "harmonic_sig_freqs": 0,
+        "top5_peaks": [
+          {
+            "freq_cd": 18.71854,
+            "period_d": 0.05342,
+            "power": 0.1468,
+            "amp_ppt": 1.398,
+            "fap": 5.270029413918673e-98
+          },
+          {
+            "freq_cd": 13.45529,
+            "period_d": 0.07432,
+            "power": 0.0859,
+            "amp_ppt": 0.987,
+            "fap": 1.13515655629486e-53
+          },
+          {
+            "freq_cd": 1.90902,
+            "period_d": 0.52383,
+            "power": 0.0893,
+            "amp_ppt": 0.962,
+            "fap": 5.015882369548075e-56
+          },
+          {
+            "freq_cd": 2.00771,
+            "period_d": 0.49808,
+            "power": 0.0326,
+            "amp_ppt": 0.555,
+            "fap": 2.4833150896352243e-17
+          },
+          {
+            "freq_cd": 1.62941,
+            "period_d": 0.61372,
+            "power": 0.0272,
+            "amp_ppt": 0.499,
+            "fap": 8.723445522658386e-14
+          }
+        ]
+      },
+      {
+        "mission": "TESS Sector 69",
+        "author": "TESS-SPOC",
+        "exptime_s": 200.0,
+        "n_points": 8850,
+        "std_ppt": 3.518,
+        "skewness": -0.011,
+        "d_even_ppt": 0.986,
+        "d_odd_ppt": 0.862,
+        "odd_even_ratio": 0.126,
+        "indep_sig_freqs": 4,
+        "harmonic_sig_freqs": 0,
+        "top5_peaks": [
+          {
+            "freq_cd": 18.72194,
+            "period_d": 0.05341,
+            "power": 0.0876,
+            "amp_ppt": 1.472,
+            "fap": 3.6753504380751323e-171
+          },
+          {
+            "freq_cd": 1.9095,
+            "period_d": 0.5237,
+            "power": 0.0397,
+            "amp_ppt": 0.945,
+            "fap": 4.140500307353927e-73
+          },
+          {
+            "freq_cd": 12.57329,
+            "period_d": 0.07953,
+            "power": 0.0226,
+            "amp_ppt": 0.7,
+            "fap": 2.8477919685306563e-39
+          },
+          {
+            "freq_cd": 1.62468,
+            "period_d": 0.6155,
+            "power": 0.0187,
+            "amp_ppt": 0.632,
+            "fap": 1.0031480461964807e-31
+          },
+          {
+            "freq_cd": 2.00164,
+            "period_d": 0.49959,
+            "power": 0.0134,
+            "amp_ppt": 0.529,
+            "fap": 1.8925654056995187e-21
+          }
+        ]
+      }
+    ]
+  },
+  "deep_followup": {
+    "gaia_dr4_pair": [
+      {
+        "source_id": "2315305857256039296",
+        "ra": "5.633722500265623",
+        "dec": "-33.625119326410974",
+        "parallax": "0.8681506363910229",
+        "parallax_error": "0.031141192",
+        "pmra": "15.287921294704299",
+        "pmra_error": "0.016349757",
+        "pmdec": "-3.5289432467380353",
+        "pmdec_error": "0.0149183925",
+        "phot_g_mean_mag": "12.5878",
+        "bp_rp": "0.40916157",
+        "ruwe": "3.91795",
+        "astrometric_excess_noise": "0.3818267",
+        "astrometric_gof_al": "78.91279",
+        "ipd_gof_harmonic_amplitude": "0.40638748",
+        "ipd_frac_high_gof": "0",
+        "radial_velocity": "32.09004",
+        "radial_velocity_error": "1.7384127",
+        "rv_renormalised_gof": "31.81391",
+        "rv_nb_transits": "21"
+      },
+      {
+        "source_id": "2315305857256039168",
+        "ra": "5.633911820441724",
+        "dec": "-33.625222705354176",
+        "parallax": "-0.8688036529416876",
+        "parallax_error": "0.7509432",
+        "pmra": "15.002235597954925",
+        "pmra_error": "0.4660147",
+        "pmdec": "-4.14545901407036",
+        "pmdec_error": "0.3565681",
+        "phot_g_mean_mag": "17.154974",
+        "bp_rp": "--",
+        "ruwe": "7.812769",
+        "astrometric_excess_noise": "3.9336941",
+        "astrometric_gof_al": "65.692894",
+        "ipd_gof_harmonic_amplitude": "1.8042054",
+        "ipd_frac_high_gof": "81",
+        "radial_velocity": "--",
+        "radial_velocity_error": "--",
+        "rv_renormalised_gof": "--",
+        "rv_nb_transits": "--"
+      }
+    ],
+    "gaia_dr3_by_coord": [
+      {
+        "source_id": "2315305857254740992",
+        "ra": "5.633714908924407",
+        "dec": "-33.62511790480373",
+        "parallax": "0.9763298893352358",
+        "parallax_error": "0.021668192",
+        "pmra": "15.299892709042803",
+        "pmra_error": "0.015187095",
+        "pmdec": "-3.6338156717219454",
+        "pmdec_error": "0.021377029",
+        "phot_g_mean_mag": "12.57588",
+        "bp_rp": "0.39686584",
+        "ruwe": "1.4979054",
+        "astrometric_excess_noise": "0.15261027",
+        "astrometric_excess_noise_sig": "29.667513",
+        "radial_velocity": "--",
+        "radial_velocity_error": "--",
+        "rv_amplitude_robust": "--",
+        "non_single_star": "0",
+        "sep": "0.024572524149602818"
+      }
+    ],
+    "gaia_dr3_ap": [
+      {
+        "source_id": "2315305857254740992",
+        "teff_gspphot": "7362.8975",
+        "logg_gspphot": "4.16",
+        "mh_gspphot": "-0.3361",
+        "distance_gspphot": "969.8948",
+        "radius_gspphot": "1.6161",
+        "teff_gspspec": "--"
+      }
+    ],
+    "tic": {
+      "ID": "308208337",
+      "Tmag": "12.3772",
+      "Teff": "7341.0",
+      "logg": "4.30349",
+      "rad": "1.50886",
+      "mass": "1.67",
+      "contratio": "0.000469962455",
+      "dstArcSec": "0.2758076712654583"
+    },
+    "exofop": {
+      "tic_id": "308208337",
+      "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=308208337",
+      "http_status": 200,
+      "has_toi": false,
+      "has_ctoi": false,
+      "has_spectra": false,
+      "has_user_notes": false,
+      "summary": "HTTP 200 | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0",
+      "error": null,
+      "counts": {
+        "spectra": 0,
+        "notes": 0,
+        "imaging": 0
+      }
+    },
+    "photometry": {
+      "2MASS": {
+        "RAJ2000": "5.633693",
+        "DEJ2000": "-33.625084",
+        "2MASS": "00223208-3337303",
+        "Jmag": "12.026",
+        "e_Jmag": "0.027",
+        "Hmag": "11.915",
+        "e_Hmag": "0.026",
+        "Kmag": "11.881",
+        "e_Kmag": "0.026",
+        "Qflg": "AAA",
+        "Rflg": "222",
+        "Bflg": "111"
+      },
+      "AllWISE": {
+        "AllWISE": "J002232.08-333730.4",
+        "RAJ2000": "5.633705",
+        "DEJ2000": "-33.6251336",
+        "Im": "Im",
+        "W1mag": "11.855",
+        "e_W1mag": "0.024",
+        "W2mag": "11.878",
+        "e_W2mag": "0.022",
+        "W3mag": "11.636",
+        "e_W3mag": "0.21",
+        "W4mag": "8.696",
+        "e_W4mag": "--"
+      }
+    },
+    "tess_lc_count": 12,
+    "tess_lc_analysis": {
+      "author": "TESS-SPOC",
+      "sector": "TESS Sector 02",
+      "n_points": 1196,
+      "baseline_d": 27.35,
+      "std_ppm": 1897.8,
+      "amp_p95_p05_pct": 0.618,
+      "ls_best_period_d": 0.52323,
+      "ls_best_power": 0.1416,
+      "ls_fap": 8.874337661889104e-36
+    },
+    "arxiv_entries": 0
+  }
+}

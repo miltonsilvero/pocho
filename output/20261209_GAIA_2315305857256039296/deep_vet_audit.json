@@ -1,0 +1,207 @@
+{
+  "target_id": "GAIA 2315305857256039296",
+  "alias": null,
+  "source": "GAIA",
+  "signal_type": "astrometric_anomaly",
+  "ra_deg": 5.633722500265623,
+  "dec_deg": -33.625119326410974,
+  "mag": 12.5878,
+  "verdict": "CLEAN_CANDIDATE",
+  "discard_reasons": [],
+  "gaia_deep": {
+    "gaia_source_id": "2315305857256039296",
+    "neighbors_10arcsec": [
+      {
+        "source_id": "2315305857256039296",
+        "gmag": 12.588,
+        "sep_arcsec": 0.002
+      },
+      {
+        "source_id": "2315305857256039168",
+        "gmag": 17.155,
+        "sep_arcsec": 0.678
+      }
+    ],
+    "close_blend_detected": false,
+    "blend_reason": null,
+    "ipd_amp": 0.4064,
+    "ipd_hi": 0,
+    "dr3_to_dr4_dpm_mas_yr": null,
+    "dr3_to_dr4_dpm_sigma": null,
+    "dr3_non_single_star": 0,
+    "nss_matches": [],
+    "discard_hit": false,
+    "discard_reasons": [],
+    "dr4_summary": {
+      "gmag": 12.5878,
+      "bp_rp": "0.40916157",
+      "parallax": "0.8681506363910229",
+      "ruwe": "3.91795",
+      "astrometric_excess_noise": "0.3818267",
+      "astrometric_gof_al": "78.91279",
+      "radial_velocity": "32.09004",
+      "radial_velocity_error": "1.7384127",
+      "rv_renormalised_gof": "31.81391",
+      "rv_nb_transits": "21"
+    },
+    "field_control_percentiles": {
+      "status": "OK",
+      "matching_strategy": "G_RVS+/-1.0 & BP-RP+/-0.20 fallback (r=2.0 deg)",
+      "radius_deg": 2.0,
+      "n_control": 18,
+      "percentiles": {
+        "ruwe": {
+          "value": 3.9179,
+          "percentile": 92.31,
+          "n_control_valid": 13,
+          "n_control_ge_target": 1,
+          "control_median": 1.0224,
+          "control_mad": 0.0254,
+          "control_p95": 3.416,
+          "control_p99": 4.8053
+        },
+        "rv_renormalised_gof": {
+          "value": 31.8139,
+          "percentile": 100.0,
+          "n_control_valid": 7,
+          "n_control_ge_target": 0,
+          "control_median": 0.0316,
+          "control_mad": 1.0904,
+          "control_p95": 13.3058,
+          "control_p99": 17.4832
+        },
+        "rv_uwe": {
+          "value": null,
+          "percentile": null,
+          "n_valid": 18
+        }
+      },
+      "adql_queries": [
+        "SELECT TOP 600 g.ruwe, g.rv_renormalised_gof, r.rv_uwe_robust FROM gaiadr4.gaia_source AS g JOIN gaiadr4.all_source_rvs AS r ON g.source_id = r.source_id WHERE CONTAINS(POINT(g.ra, g.dec), CIRCLE(5.63372, -33.62512, 2.00)) = 1 AND g.phot_g_mean_mag BETWEEN 11.588 AND 13.588 AND g.bp_rp BETWEEN 0.209 AND 0.609 AND g.rv_nb_transits >= 5 AND g.source_id != 2315305857256039296"
+      ],
+      "raw_hash": "a41c1ded4d7d359a1ee622b0758195196168b451baf6a4ea0dd968ff1e832810",
+      "error": null
+    }
+  },
+  "lamost_and_tycho": {
+    "lamost_epochs": [],
+    "lamost_sb_matches": 0,
+    "tycho2": null,
+    "classic_aliases": [],
+    "discard_hit": false,
+    "discard_reasons": []
+  },
+  "blocking_catalogs": {
+    "object_name": "GAIA 2315305857256039296",
+    "tic_id": null,
+    "ra_deg": 5.633722500265623,
+    "dec_deg": -33.625119326410974,
+    "radius_arcsec": 15.0,
+    "verdict": "CLEAN_CANDIDATE",
+    "discard_reasons": [],
+    "simbad": {
+      "server_used": "simbad.harvard.edu (TAP)",
+      "by_coords": [
+        {
+          "oid": 1209497,
+          "main_id": "CD-34   111",
+          "otype": "*",
+          "ra": 5.633625,
+          "dec": -33.62511111111112,
+          "nbref": 3,
+          "rvz_radvel": null,
+          "otypes": "*"
+        }
+      ],
+      "by_name": [],
+      "bibcodes": [
+        {
+          "bibcode": "1968BOTT....4..253P",
+          "title": "A finding list of stars of spectral type A7 and earlier in regions at high galactic latitudes. II. South Galactic Pole.",
+          "journal": "BOTT"
+        },
+        {
+          "bibcode": "1971AJ.....76..338S",
+          "title": "A finding list of early-type stars near the South Galactic Pole.",
+          "journal": "AJ"
+        },
+        {
+          "bibcode": "1988ApJS...68..463L",
+          "title": "Young, high-velocity A stars. I. Rotational velocities and a catalog of early-type stars at the South Galactic Pole.",
+          "journal": "ApJS"
+        }
+      ],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "error": null
+    },
+    "vizier": {
+      "server_used": "vizier.cfa.harvard.edu",
+      "catalogs": {
+        "sb9": {
+          "catalog": "B/sb9/main",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "wds": {
+          "catalog": "B/wds/wds",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "vsx": {
+          "catalog": "B/vsx/vsx",
+          "matched": false,
+          "rows": [],
+          "error": null
+        }
+      },
+      "discard_hit": false,
+      "discard_reasons": []
+    },
+    "exofop": {
+      "skipped": true
+    }
+  },
+  "hallazgo_md": null,
+  "output_dir": "/home/miltix/Documents/pocho/output/20261209_GAIA_2315305857256039296",
+  "field_control_percentiles": {
+    "status": "OK",
+    "matching_strategy": "G_RVS+/-1.0 & BP-RP+/-0.20 fallback (r=2.0 deg)",
+    "radius_deg": 2.0,
+    "n_control": 18,
+    "percentiles": {
+      "ruwe": {
+        "value": 3.9179,
+        "percentile": 92.31,
+        "n_control_valid": 13,
+        "n_control_ge_target": 1,
+        "control_median": 1.0224,
+        "control_mad": 0.0254,
+        "control_p95": 3.416,
+        "control_p99": 4.8053
+      },
+      "rv_renormalised_gof": {
+        "value": 31.8139,
+        "percentile": 100.0,
+        "n_control_valid": 7,
+        "n_control_ge_target": 0,
+        "control_median": 0.0316,
+        "control_mad": 1.0904,
+        "control_p95": 13.3058,
+        "control_p99": 17.4832
+      },
+      "rv_uwe": {
+        "value": null,
+        "percentile": null,
+        "n_valid": 18
+      }
+    },
+    "adql_queries": [
+      "SELECT TOP 600 g.ruwe, g.rv_renormalised_gof, r.rv_uwe_robust FROM gaiadr4.gaia_source AS g JOIN gaiadr4.all_source_rvs AS r ON g.source_id = r.source_id WHERE CONTAINS(POINT(g.ra, g.dec), CIRCLE(5.63372, -33.62512, 2.00)) = 1 AND g.phot_g_mean_mag BETWEEN 11.588 AND 13.588 AND g.bp_rp BETWEEN 0.209 AND 0.609 AND g.rv_nb_transits >= 5 AND g.source_id != 2315305857256039296"
+    ],
+    "raw_hash": "a41c1ded4d7d359a1ee622b0758195196168b451baf6a4ea0dd968ff1e832810",
+    "error": null
+  }
+}

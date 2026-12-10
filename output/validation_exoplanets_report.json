@@ -1,0 +1,43 @@
+{
+  "mode": "offline_exoplanet_validation",
+  "n_known_planets": 10,
+  "n_eclipsing_binaries": 8,
+  "confusion_matrix": {
+    "tp": 9,
+    "fn": 1,
+    "fp": 0,
+    "tn": 8
+  },
+  "metrics": {
+    "recovery_rate_recall": 0.9,
+    "false_positive_rate": 0.0,
+    "precision": 1.0,
+    "f1_score": 0.9474
+  },
+  "missed_planets": [
+    "GRAZING_PL_09"
+  ],
+  "false_positives": [],
+  "provenance": {
+    "timestamp_utc": "2026-12-09T20:51:01+00:00",
+    "pocho_version": "2.5.0",
+    "python_version": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "random_seed": 42,
+    "package_versions": {
+      "astropy": "8.0.3",
+      "astroquery": "0.4.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "matplotlib": "3.11.2",
+      "textual": "8.2.8"
+    },
+    "adql_queries": [],
+    "raw_response_hashes": {
+      "exoplanet_fixtures": "5ffbb91582c7fec31d0ce63c9d00df70078e0bfd4b87013254918759c989ada1"
+    }
+  }
+}

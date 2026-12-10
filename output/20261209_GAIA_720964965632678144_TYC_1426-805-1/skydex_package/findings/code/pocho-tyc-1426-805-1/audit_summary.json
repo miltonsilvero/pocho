@@ -1,0 +1,198 @@
+{
+  "target_id": "GAIA 720964965632678144",
+  "alias": "TYC 1426-805-1",
+  "tic_id": "171598708",
+  "source": "GAIA",
+  "signal_type": "astrometric_anomaly",
+  "ra_deg": 156.75945484163938,
+  "dec_deg": 20.863180454507376,
+  "mag": 10.4276,
+  "verdict": "CLEAN_CANDIDATE",
+  "discard_reasons": [],
+  "gaia_deep": {
+    "gaia_source_id": "720964965632678144",
+    "dr3_source_id": "720964965632678144",
+    "neighbors_10arcsec": [
+      {
+        "source_id": "720964965632678144",
+        "gmag": 10.428,
+        "sep_arcsec": 0.002
+      }
+    ],
+    "co_moving_companions": [],
+    "close_blend_detected": false,
+    "blend_reason": null,
+    "ipd_amp": 0.0579,
+    "ipd_hi": 0,
+    "dr3_to_dr4_dpm_mas_yr": 0.1314,
+    "dr3_to_dr4_dpm_sigma": 4.16,
+    "dr3_non_single_star": 0,
+    "dr3_astrophysical": {
+      "teff_gspphot": "5974.629",
+      "logg_gspphot": "3.9273",
+      "mh_gspphot": "-0.5246",
+      "distance_gspphot": "334.4235",
+      "radius_gspphot": "2.271"
+    },
+    "nss_matches": [],
+    "discard_hit": false,
+    "discard_reasons": [],
+    "dr3_summary": {
+      "source_id": "720964965632678144",
+      "ruwe": "1.70891",
+      "rv": "46.91935",
+      "rv_amp_robust": "42.21562"
+    },
+    "dr4_summary": {
+      "gmag": 10.4276,
+      "bp_rp": "0.75464153",
+      "parallax": "2.8461028408893836",
+      "ruwe": "2.2259555",
+      "astrometric_excess_noise": "0.28324074",
+      "astrometric_gof_al": "40.164265",
+      "radial_velocity": "44.396816",
+      "radial_velocity_error": "3.057798",
+      "rv_renormalised_gof": "65.4765",
+      "rv_nb_transits": "32"
+    }
+  },
+  "lamost_and_tycho": {
+    "lamost_epochs": [],
+    "lamost_sb_matches": 0,
+    "tycho2": {
+      "id": "TYC 1426-805-1",
+      "pmRA": "-54.9",
+      "pmDE": "-12.2"
+    },
+    "classic_aliases": [],
+    "discard_hit": false,
+    "discard_reasons": []
+  },
+  "hgca_and_kervella": {
+    "hip_id": null,
+    "kervella2019": null,
+    "kervella2022": null,
+    "brandt2021_hgca": null,
+    "discard_hit": false,
+    "discard_reasons": []
+  },
+  "blocking_catalogs": {
+    "object_name": "TYC 1426-805-1",
+    "tic_id": "171598708",
+    "ra_deg": 156.75945484163938,
+    "dec_deg": 20.863180454507376,
+    "radius_arcsec": 15.0,
+    "verdict": "CLEAN_CANDIDATE",
+    "discard_reasons": [],
+    "simbad": {
+      "server_used": "simbad.harvard.edu (TAP)",
+      "by_coords": [
+        {
+          "oid": 1710068,
+          "main_id": "BD+21  2196",
+          "otype": "PM*",
+          "ra": 156.75973563227,
+          "dec": 20.86322808572,
+          "nbref": 3,
+          "rvz_radvel": 49.91,
+          "otypes": "*|NIR|PM*"
+        }
+      ],
+      "by_name": [
+        {
+          "oid": 1710068,
+          "main_id": "BD+21  2196",
+          "otype": "PM*",
+          "ra": 156.75973563227,
+          "dec": 20.86322808572,
+          "nbref": 3,
+          "rvz_radvel": 49.91,
+          "otypes": "*|NIR|PM*"
+        }
+      ],
+      "bibcodes": [
+        {
+          "bibcode": "2004A&A...418..357K",
+          "title": "The Pul-3 catalogue of 58483 stars in the Tycho-2 system.",
+          "journal": "A&A"
+        },
+        {
+          "bibcode": "2014ASPC..485..223B",
+          "title": "The JMMC stellar diameters catalog v2 (JSDC): a new release based on SearchCal improvements",
+          "journal": "ASPC"
+        },
+        {
+          "bibcode": "2019MNRAS.490.3158C",
+          "title": "A catalogue of stellar diameters and fluxes for mid-infrared interferometry.",
+          "journal": "MNRAS"
+        }
+      ],
+      "discard_hit": false,
+      "discard_reasons": [],
+      "error": null
+    },
+    "vizier": {
+      "server_used": "vizier.cfa.harvard.edu",
+      "catalogs": {
+        "sb9": {
+          "catalog": "B/sb9/main",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "wds": {
+          "catalog": "B/wds/wds",
+          "matched": false,
+          "rows": [],
+          "error": null
+        },
+        "vsx": {
+          "catalog": "B/vsx/vsx",
+          "matched": false,
+          "rows": [],
+          "error": null
+        }
+      },
+      "discard_hit": false,
+      "discard_reasons": []
+    },
+    "exofop": {
+      "tic_id": "171598708",
+      "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=171598708",
+      "http_status": 200,
+      "has_toi": false,
+      "has_ctoi": false,
+      "has_spectra": false,
+      "has_user_notes": false,
+      "summary": "HTTP 200 | TOI=False | CTOI=False | Spectra=0 | Notes=0 | Imaging=0",
+      "error": null,
+      "counts": {
+        "spectra": 0,
+        "notes": 0,
+        "imaging": 0
+      }
+    }
+  },
+  "tess_photometry": {
+    "tic_id": "171598708",
+    "tic_meta": {},
+    "lc_products": 0,
+    "classification": "NO_TESS_DATA",
+    "sector_used": null,
+    "top5_peaks": [],
+    "skewness": null,
+    "odd_even_ratio": null,
+    "indep_sig_freqs": 0,
+    "harmonic_sig_freqs": 0,
+    "error": "Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+  },
+  "arxiv": {
+    "queried": [
+      "TYC 1426-805-1",
+      "720964965632678144",
+      "TIC 171598708"
+    ],
+    "entries": 0,
+    "error": null
+  }
+}

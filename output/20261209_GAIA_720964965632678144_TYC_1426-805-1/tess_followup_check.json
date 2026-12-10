@@ -1,0 +1,17 @@
+{
+  "tic_id": "171598708",
+  "tic_meta": {},
+  "lc_products": 0,
+  "classification": "NO_TESS_DATA",
+  "sector_used": null,
+  "top5_peaks": [],
+  "skewness": null,
+  "odd_even_ratio": null,
+  "indep_sig_freqs": 0,
+  "harmonic_sig_freqs": 0,
+  "figure_path": null,
+  "error": "Request failed.  If this problem persists, please notify archive[at]stsci.edu.'",
+  "bls_check": {
+    "bls_err": "Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+  }
+}
